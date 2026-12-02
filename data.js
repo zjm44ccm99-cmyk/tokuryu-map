@@ -1,5 +1,5 @@
 /* トクリュウ事件マップ データ。自動更新はこのファイルだけを編集する。 */
-const UPDATED="2026-12-02";
+const UPDATED="2026-12-03";
 const TYPES={
   murder:{label:"強盗殺人",color:"var(--murder)",rank:4},
   robbery:{label:"強盗・強盗致傷",color:"var(--robbery)",rank:3},
@@ -41,6 +41,12 @@ const PLACES={
 };
 const S24="首都圏連続強盗（2024）";
 const CASES=[
+ {d:"2026-12-02",show:"2026年12月2日報道",basis:"headline",pref:"奈良",city:"奈良市",type:"theft",
+  desc:"奈良市内などの住宅で金品を盗んだ事件で、匿流とみられるグループのメンバーに実行役への資金を出した疑いで、元暴力団員の男が窃盗未遂などの疑いで逮捕された。",
+  src:"NHK奈良",url:"https://news.web.nhk/newsweb/na/nd-20261202de84979"},
+ {d:"1900-01-01",nodate:true,show:"報道時期未確認",basis:"headline",pref:"神奈川",city:"県内",type:"theft",
+  desc:"集合住宅に侵入して金庫を盗んだ疑いで男3人が逮捕され、神奈川県警はトクリュウの指示役と実行役とみて調べている。",
+  src:"東京新聞",url:"https://www.tokyo-np.co.jp/article/528768"},
  {d:"2026-07-09",show:"2026年7月9日報道",basis:"headline",pref:"埼玉",city:"さいたま市",type:"prep",
   desc:"強盗目的で覆面やバールなどを準備し住宅付近にいたとして、男3人が強盗予備の疑いで逮捕された。この住宅は繰り返し闇バイトによる空き巣被害に遭っており、トクリュウが標的の情報を集めていた可能性があるとみて調べている。",
   src:"NHK",url:"https://news.web.nhk/newsweb/na/na-k10015173081000"},
