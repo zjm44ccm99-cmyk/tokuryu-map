@@ -1,5 +1,5 @@
 /* トクリュウ事件マップ データ。自動更新はこのファイルだけを編集する。 */
-const UPDATED="2026-12-03";
+const UPDATED="2026-12-04";
 const TYPES={
   murder:{label:"強盗殺人",color:"var(--murder)",rank:4},
   robbery:{label:"強盗・強盗致傷",color:"var(--robbery)",rank:3},
@@ -38,7 +38,7 @@ const PLACES={
  "静岡|長泉町":[35.138,138.897],"静岡|県東部":[35.10,138.90,1],
  "埼玉|新座市":[35.793,139.565],"埼玉|杉戸町":[36.026,139.736],"神奈川|茅ヶ崎市":[35.334,139.404],"山梨|県内":[35.60,138.62,1],"神奈川|県内":[35.45,139.35,1],
  "大分|県内":[33.20,131.45,1],"岩手|県内":[39.60,141.35,1],"東京|都内":[35.69,139.55,1],"岡山|県内":[34.85,133.80,1],"兵庫|西宮市":[34.738,135.342],
- "群馬|太田市":[36.291,139.375],"京都|宇治市":[34.884,135.800],"宮城|仙台市":[38.268,140.870],"大阪|枚方市":[34.814,135.651],"新潟|五泉市":[37.744,139.183],"埼玉|鴻巣市":[36.066,139.522]
+ "群馬|太田市":[36.291,139.375],"京都|宇治市":[34.884,135.800],"宮城|仙台市":[38.268,140.870],"大阪|枚方市":[34.814,135.651],"新潟|五泉市":[37.744,139.183],"埼玉|鴻巣市":[36.066,139.522],"兵庫|県内":[35.04,134.83,1],"北海道|旭川市":[43.771,142.365],"静岡|沼津市":[35.096,138.864],"福島|会津若松市":[37.495,139.930]
 };
 const S24="首都圏連続強盗（2024）";
 const CASES=[
@@ -105,9 +105,9 @@ const CASES=[
  {d:"2026-08-14",show:"2026年8月14日",pref:"福岡",city:"福岡市東区",type:"robbery",
   desc:"男3人がゴルフクラブや刃物のような物を持って食材店に押し入り、売上金など現金410万円を奪った。逃げようとした店員が転倒してけが。闇バイトで集まったとみられ、これまでに4人を逮捕。",
   src:"TNCテレビ西日本",url:"https://news.tnc.co.jp/news/articles/NID2026081531671"},
- {d:"2025-08-10",show:"2025年8月報道",pref:"福島",city:"県内",type:"robbery",
+ {d:"2025-08-10",show:"2025年8月報道",pref:"福島",city:"会津若松市",type:"robbery",
   desc:"パチンコ店でおもちゃの拳銃を使い現金約2800万円を奪った疑いで、闇バイトで知り合ったとみられる宮城県の男ら2人を逮捕。",
-  src:"仙台放送",url:"https://topics.smt.docomo.ne.jp/article/oxtv/region/oxtv-27334"},
+  src:"福島民友新聞",url:"https://www.minyu-net.com/news/detail/2025081507305239671"},
  {d:"2025-10-05",show:"2025年10月報道",pref:"福岡",city:"県内",type:"robbery",
   desc:"貴金属を奪った強盗の疑いで少年ら4人を逮捕。被害は約3000万円。闇バイトで集められた可能性。",
   src:"共同通信（高知新聞）",url:"https://www.kochinews.co.jp/article/detail/916206"},
@@ -160,7 +160,7 @@ const CASES=[
   desc:"店舗などに手荒に侵入する窃盗が約60件。指示役とみられる男と現役暴力団組員を逮捕。実行役は大学生ら少年4人。",
   src:"東スポWEB",url:"https://www.tokyo-sports.co.jp/articles/-/391168"},
  {d:"2026-06-15",show:"2026年6月",pref:"茨城",city:"鹿嶋市",type:"prep",
-  desc:"強盗目的で法人役員の住宅敷地に侵入した疑い。実行役3人に続き、10月に4人目を逮捕。",
+  desc:"強盗目的で法人役員の住宅敷地に侵入した疑い。実行役3人に続き、10月に4人目を逮捕。12月には指示役とみられる女が強盗予備の疑いで再逮捕されたと報じられた。",
   src:"NHK",url:"https://news.web.nhk/newsweb/na/nd-20261028de67081"},
  {d:"2026-06-16",show:"2026年6月",pref:"香川",city:"県内",type:"prep",
   desc:"空き家の屋根に、下見のためとみられる小型カメラとバッテリーが設置されているのを県警が発見。",
@@ -179,7 +179,7 @@ const CASES=[
   src:"読売新聞（Yahoo!ニュース）",url:"https://news.yahoo.co.jp/articles/87975f391364a2b48bcb43360441c047687bd98d"},
  {d:"2024-11-01",show:"2024年（11月に一斉逮捕）",pref:"高知",city:"県内",type:"fraud",
   desc:"偽ロレックスを本物と偽り、中国・四国7県の買い取り店21店に売った詐欺。高知県内は7店・約1240万円で最大の被害。SNSで集まり役割分担した男15人を高知県警が逮捕し、後に上位とみられる大学生と少年も逮捕。",
-  src:"高知さんさんテレビ（Yahoo!ニュース）",url:"https://news.yahoo.co.jp/articles/67ba382c48ce8eead37a14b488dfb2e014801caf"},
+  src:"高知新聞",url:"https://www.kochinews.co.jp/article/detail/803726"},
  {d:"2026-03-20",show:"2026年3月",pref:"徳島",city:"徳島市",type:"theft",
   desc:"書店兼中古品店に侵入しゲーム機などを盗んだ疑いで、少年ら4人を兵庫・徳島県警が逮捕。兵庫県内の店舗窃盗と合わせて捜査。",
   src:"徳島新聞",url:"https://www.topics.or.jp/articles/-/1453065"},
@@ -250,12 +250,12 @@ const CASES=[
   desc:"スマートフォンなど約220万円相当を盗んだ疑いで、トクリュウの実行役とみられる男ら2人を逮捕。兵庫や香川でも同様の事件。",
   src:"福井テレビ（Yahoo!ニュース）",url:"https://news.yahoo.co.jp/articles/6e109166d05278d8a780daf1fb9fb144c730bae5"},
  {d:"1900-01-01",nodate:true,show:"報道時期未確認",basis:"headline",pref:"熊本",city:"県内",type:"theft",
-  desc:"少年らと共謀してネックレスなど約560万円相当を盗んだ疑いで、トクリュウのリーダー格とみられる男を逮捕。商業施設への侵入も指示した疑い。",
+  desc:"少年らと共謀してネックレスなど約560万円相当を盗んだ疑いで、トクリュウのリーダー格とみられる男を逮捕。商業施設への侵入も指示した疑い。この事件で逮捕された男性の1人は、後に熊本地検が不起訴にしたと報じられた。",
   src:"RKK熊本放送（Yahoo!ニュース）",url:"https://news.yahoo.co.jp/articles/13446b98099f9d6551d7399a4c202fbc88cb6274"},
  {d:"2026-05-01",show:"2026年5月1日",pref:"佐賀",city:"県内",type:"prep",
   desc:"県内の住宅に強盗目的で侵入しようとした疑いで、トクリュウとみられる男5人を鹿児島県出水市などで逮捕。",
   src:"サガテレビ",url:"https://www.sagatv.co.jp/news/archives/2026052123346"},
- {d:"1900-01-01",nodate:true,show:"報道時期未確認",basis:"headline",pref:"鹿児島",city:"県内",type:"prep",
+ {d:"2026-05-21",show:"2026年5月報道",basis:"headline",pref:"鹿児島",city:"県内",type:"prep",
   desc:"強盗目的でバールを用意したなどの疑いで、会社員ら男5人を逮捕・送検。トクリュウの可能性。",
   src:"MBC南日本放送（Yahoo!ニュース）",url:"https://news.yahoo.co.jp/articles/81424e7995df9847ac27c98551f1b715b4e8355a"},
  {d:"1900-01-01",nodate:true,show:"報道時期未確認",basis:"headline",pref:"山口",city:"県内",type:"theft",
@@ -330,11 +330,23 @@ const CASES=[
  {d:"2026-12-01",show:"2026年12月1日報道",pref:"愛知",city:"名古屋市",type:"robbery",basis:"headline",
   desc:"4月に名古屋市の風俗店の事務所へ押し入り、店員を工具で殴ってけがをさせ現金40万円余りを奪ったとして、3人が強盗傷害などの疑いで逮捕された。トクリュウによる犯行の可能性があるとみられる。",
   src:"NHK",url:"https://news.web.nhk/newsweb/na/nd-20261201de84677"},
+ {d:"2026-08-15",show:"2026年8月（12月3日報道）",pref:"兵庫",city:"県内",type:"fraud",
+  desc:"海外で特殊詐欺の電話役をする仕事があると知人の男性を勧誘・面接したとして、男3人が職業安定法違反の疑いで逮捕された。岡山県警はトクリュウの犯行とみている。",
+  src:"KSB瀬戸内海放送",url:"https://news.ksb.co.jp/article/17103792"},
+ {d:"2026-11-25",show:"2026年11月25日報道",basis:"headline",pref:"北海道",city:"旭川市",type:"theft",
+  desc:"住宅に侵入して現金や高級腕時計など計1000万円超を盗んだ疑いで男らを逮捕し、盗品を譲り受けた側も摘発。トクリュウの犯行の可能性がある。",
+  src:"HBCニュース北海道（Yahoo!ニュース）",url:"https://news.yahoo.co.jp/articles/7cc56c96822c1923d7c435fe42577770cda3152b"},
+ {d:"2026-02-18",show:"2026年2月18日",basis:"headline",pref:"静岡",city:"磐田市",type:"robbery",
+  desc:"質店で店主に刃物を突き付けてけがをさせた強盗致傷事件で、後に指示役と運転手役とみられる男2人も逮捕された。匿名・流動型犯罪グループの犯行とみて捜査している。",
+  src:"静岡新聞アットエス",url:"https://www.at-s.com/snews/article/ats/2067019.html"},
 ];
 
 /* 警察の注意情報（予兆電話・不審な電話や訪問の多発など）。サイトには発表日から30日間だけ表示される。
    kind: 予兆電話／注意情報。電話番号・個人名は書かない。 */
 const ALERTS=[
+ {d:"2026-12-03",kind:"注意情報",pref:"静岡",city:"沼津市",
+  desc:"配送業者を名乗る電話から警察官役などに転送し、荷物に現金やカードが入っていたとして個人情報を聞き出し振込を求める手口が相次ぎ、沼津警察署が注意を呼びかけ（11月末までに問い合わせ33件）。",
+  src:"静岡朝日テレビ",url:"https://look.satv.co.jp/content_news/incident/104642"},
  {d:"2026-12-03",kind:"注意情報",pref:"神奈川",city:"県内",basis:"headline",
   desc:"神奈川県警が12月3日にも特殊詐欺警報を出し、詐欺への注意を呼びかけている。",
   src:"tvkニュース（Yahoo!ニュース）",url:"https://news.yahoo.co.jp/articles/9f8c01f2fa7e55e08df82a62930e640550e66f7e"},
@@ -430,6 +442,7 @@ const ALERTS=[
 /* 都道府県警察の公式SNS。県警の公式サイト（verify）でリンクが確認できたものだけを載せる。
    url は x.com のアカウントか、県警公式サイトの案内ページ。 */
 const POLICE_LINKS={
+ "岐阜":[{name:"岐阜県警察（X）",url:"https://x.com/Gifupolice_koho",verify:"https://www.pref.gifu.lg.jp/site/police/474833.html"}],
  "埼玉":[{name:"埼玉県警 特殊詐欺対策室（X）",url:"https://x.com/spp_tokusa",verify:"https://www.police.pref.saitama.lg.jp/kenke/sns/x.html"}],
  "千葉":[{name:"千葉県警察（X）",url:"https://x.com/Chibakenkei",verify:"https://www.police.pref.chiba.jp/kohoka/sns_index.html"}],
  "高知":[{name:"高知県警察（X）",url:"https://x.com/kochi_police",verify:"https://www.police.pref.kochi.lg.jp/docs/2023103100284/file_contents/20231001_X_policy.pdf"}],
