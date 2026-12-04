@@ -1,5 +1,5 @@
 /* トクリュウ事件マップ データ。自動更新はこのファイルだけを編集する。 */
-const UPDATED="2026-12-04";
+const UPDATED="2026-12-05";
 const TYPES={
   murder:{label:"強盗殺人",color:"var(--murder)",rank:4},
   robbery:{label:"強盗・強盗致傷",color:"var(--robbery)",rank:3},
@@ -10,6 +10,7 @@ const TYPES={
 };
 /* 市区町村の中心付近（役所所在地の概略）。vague=市区町村不明で県の中心 */
 const PLACES={
+ "秋田|秋田市":[39.720,140.103],
  "熊本|益城町":[32.783,130.816],"熊本|熊本市":[32.803,130.708],
  "東京|都内":[35.69,139.69,1],
  "埼玉|宮代町":[36.027,139.722],"埼玉|春日部市":[35.975,139.752],
@@ -42,6 +43,9 @@ const PLACES={
 };
 const S24="首都圏連続強盗（2024）";
 const CASES=[
+ {d:"2026-02-15",show:"2026年2月（12月2日起訴報道）",pref:"秋田",city:"秋田市",type:"robbery",
+  desc:"住宅に侵入して現金を奪おうとした強盗未遂で、匿流への関与が疑われる男2人が12月2日に住居侵入と強盗未遂の罪で起訴された。ともに逮捕された20代の男性1人は不起訴となった。",
+  src:"AKT秋田テレビ（公式YouTube）",url:"https://www.youtube.com/watch?v=DTeD6ok3P58"},
  {d:"2026-07-14",show:"2026年7月14日（12月3日報道）",pref:"群馬",city:"太田市",type:"theft",
   desc:"不審な電話を受けた住人が警察の助言で転居した後の空き家に侵入し、物を盗んだ疑いで警視庁が男3人を逮捕。匿流が住人のいる想定で強盗を計画していたとみられる。",
   src:"デイリースポーツ",url:"https://www.daily.co.jp/society/national/2026/12/03/0021099606.shtml"},
@@ -221,7 +225,7 @@ const CASES=[
   src:"日本経済新聞",url:"https://www.nikkei.com/article/DGXZQOUE21AE00R21C24A0000000/"},
  {d:"2026-05-22",show:"2026年5月22日",basis:"headline",pref:"東京",city:"新宿区",type:"prep",
   desc:"四谷で、買い取り店に持ち込まれる金塊を狙って強盗の準備をしていたとみられる男らを、警戒中の警察が確保。トクリュウの可能性。警視庁は11月12日、14人が逮捕された同事件の指示役とみられる会社経営の女を強盗予備の疑いで逮捕した（NHK、KSB報道）。",
-  src:"テレビ朝日系（YouTube）",url:"https://www.youtube.com/watch?v=sLhcUJIdFDI"},
+  src:"KSB瀬戸内海放送（ANN）",url:"https://news.ksb.co.jp/ann/article/17104205"},
  {d:"2026-06-25",show:"2026年6月報道",basis:"headline",pref:"福岡",city:"田川市",type:"prep",
   desc:"住宅に押し入る強盗を準備した疑いで、実行役ら3〜4人を逮捕。トクリュウとの関わりを捜査。",
   src:"NHK",url:"https://news.web.nhk/newsweb/na/nb-5020020878"},
@@ -237,18 +241,18 @@ const CASES=[
  {d:"2026-10-07",show:"2026年10月報道",basis:"headline",pref:"京都",city:"府内",type:"prep",
   desc:"京都での窃盗未遂などの疑いで、犯行を計画する「案件屋」とみられる男を再逮捕。",
   src:"NHK",url:"https://news.web.nhk/newsweb/na/nd-20261007de56070"},
- {d:"1900-01-01",nodate:true,show:"報道時期未確認",basis:"headline",pref:"奈良",city:"奈良市",type:"robbery",
+ {d:"2026-05-25",show:"2026年5月報道",basis:"headline",pref:"奈良",city:"奈良市",type:"robbery",
   desc:"住宅で高齢女性がけがをした強盗傷害で、男子高校生ら3人を逮捕。トクリュウの可能性。",
-  src:"MBSニュース（Yahoo!ニュース）",url:"https://news.yahoo.co.jp/articles/f6c8404ce115a7f81b72f83355a8e6c00fdb4a85"},
+  src:"KAB熊本朝日放送（ANN）",url:"https://www.kab.co.jp/news/article/16591499"},
  {d:"2026-07-10",show:"2026年7月報道",basis:"headline",pref:"山形",city:"天童市",type:"prep",
   desc:"住宅周辺を下見し強盗を準備した疑いで20代の男3人を逮捕。指示役は23歳の男とみられ、さらに上の存在も捜査。",
   src:"さくらんぼテレビ（Yahoo!ニュース）",url:"https://news.yahoo.co.jp/articles/1f65fe1d7afcbbe6e1b055c2aa4bdbb31b0856f2"},
  {d:"1900-01-01",nodate:true,show:"報道時期未確認",basis:"headline",pref:"宮城",city:"県内",type:"robbery",
   desc:"現金を奪う目的で暴行したとして6人を逮捕。トクリュウの関与も含めて捜査。",
   src:"ミヤギテレビ（Yahoo!ニュース）",url:"https://news.yahoo.co.jp/articles/e88ffbb1474cd81649e877a724ee9413d25f426c"},
- {d:"1900-01-01",nodate:true,show:"報道時期未確認",basis:"headline",pref:"福井",city:"県内",type:"theft",
+ {d:"2026-08-25",show:"2026年8月報道",basis:"headline",pref:"福井",city:"県内",type:"theft",
   desc:"スマートフォンなど約220万円相当を盗んだ疑いで、トクリュウの実行役とみられる男ら2人を逮捕。兵庫や香川でも同様の事件。",
-  src:"福井テレビ（Yahoo!ニュース）",url:"https://news.yahoo.co.jp/articles/6e109166d05278d8a780daf1fb9fb144c730bae5"},
+  src:"福井新聞",url:"https://www.fukuishimbun.co.jp/articles/-/2683101"},
  {d:"1900-01-01",nodate:true,show:"報道時期未確認",basis:"headline",pref:"熊本",city:"県内",type:"theft",
   desc:"少年らと共謀してネックレスなど約560万円相当を盗んだ疑いで、トクリュウのリーダー格とみられる男を逮捕。商業施設への侵入も指示した疑い。この事件で逮捕された男性の1人は、後に熊本地検が不起訴にしたと報じられた。",
   src:"RKK熊本放送（Yahoo!ニュース）",url:"https://news.yahoo.co.jp/articles/13446b98099f9d6551d7399a4c202fbc88cb6274"},
@@ -344,6 +348,12 @@ const CASES=[
 /* 警察の注意情報（予兆電話・不審な電話や訪問の多発など）。サイトには発表日から30日間だけ表示される。
    kind: 予兆電話／注意情報。電話番号・個人名は書かない。 */
 const ALERTS=[
+ {d:"2026-12-02",kind:"注意情報",pref:"奈良",city:"県内",basis:"headline",
+  desc:"奈良県内の特殊詐欺被害が過去最悪となり、その大半で「+」から始まる国際電話が悪用されていると報じられた。心当たりのない国際電話に注意。",
+  src:"NHK",url:"https://news.web.nhk/newsweb/na/nd-20261202de85051"},
+ {d:"2026-12-02",kind:"注意情報",pref:"福岡",city:"県内",
+  desc:"福岡県内の特殊詐欺の被害額が2026年10月末までで89億円余りに上り、高止まりが続いているとして、警察が注意を呼びかけている。",
+  src:"NHK",url:"https://news.web.nhk/newsweb/na/nd-20261202de84805"},
  {d:"2026-12-04",kind:"予兆電話",pref:"兵庫",city:"西宮市",
   desc:"12月3日〜4日に、郵便局、警察官、市役所、宅配業者を名乗る予兆電話や不審電話。3日には市役所職員をかたる医療費の還付金詐欺で約98万円の被害も出た。",
   src:"西宮市（兵庫県警察の発表）",url:"https://www.nishi.or.jp/kurashi/anshin/bohanjoho/chui/bouhannjouhou.html"},
@@ -451,6 +461,8 @@ const ALERTS=[
 /* 都道府県警察の公式SNS。県警の公式サイト（verify）でリンクが確認できたものだけを載せる。
    url は x.com のアカウントか、県警公式サイトの案内ページ。 */
 const POLICE_LINKS={
+ "兵庫":[{name:"兵庫県警察（X）",url:"https://x.com/Hyogo_Police",verify:"https://www.police.pref.hyogo.lg.jp/sonota/sns.htm"}],
+ "滋賀":[{name:"滋賀県警 生活安全企画課のX（公式の案内ページ）",url:"https://www.pref.shiga.lg.jp/police/pa11/15741.html",verify:"https://www.pref.shiga.lg.jp/police/pa11/15741.html"}],
  "岐阜":[{name:"岐阜県警察（X）",url:"https://x.com/Gifupolice_koho",verify:"https://www.pref.gifu.lg.jp/site/police/474833.html"}],
  "埼玉":[{name:"埼玉県警 特殊詐欺対策室（X）",url:"https://x.com/spp_tokusa",verify:"https://www.police.pref.saitama.lg.jp/kenke/sns/x.html"}],
  "千葉":[{name:"千葉県警察（X）",url:"https://x.com/Chibakenkei",verify:"https://www.police.pref.chiba.jp/kohoka/sns_index.html"}],
