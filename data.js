@@ -1,5 +1,5 @@
 /* トクリュウ事件マップ データ。自動更新はこのファイルだけを編集する。 */
-const UPDATED="2026-12-05";
+const UPDATED="2026-12-06";
 const TYPES={
   murder:{label:"強盗殺人",color:"var(--murder)",rank:4},
   robbery:{label:"強盗・強盗致傷",color:"var(--robbery)",rank:3},
@@ -477,7 +477,8 @@ const POLICE_LINKS={
  "静岡":[{name:"静岡県警察 防犯情報のX（公式の案内ページ）",url:"https://www.pref.shizuoka.jp/police/kurashi/bohan/twitter-policy.html",verify:"https://www.pref.shizuoka.jp/police/about/sns/index.html"}],
  "愛知":[{name:"愛知県警 特殊詐欺の被害防止（X）",url:"https://x.com/AP_seiants",verify:"https://www.pref.aichi.jp/police/twitter/index.html"}],
  "京都":[{name:"京都府警 特殊詐欺対策のX（公式の案内ページ）",url:"https://www.pref.kyoto.jp/fukei/site/sotai2/twitter/index.html",verify:"https://www.pref.kyoto.jp/fukei/sns.html"}],
- "広島":[{name:"広島県警察（X）",url:"https://x.com/HP_maplekun",verify:"https://www.pref.hiroshima.lg.jp/site/police/sns-unyou.html"}]
+ "広島":[{name:"広島県警察（X）",url:"https://x.com/HP_maplekun",verify:"https://www.pref.hiroshima.lg.jp/site/police/sns-unyou.html"}],
+ "岡山":[{name:"岡山県警察（X）",url:"https://x.com/okayama_police",verify:"https://www.pref.okayama.jp/site/kenkei/708212.html"}]
 };
 
 /* 都道府県警察の連絡先。県警の公式サイト（verify）で確認できた番号だけを載せる。
