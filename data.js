@@ -1,5 +1,5 @@
 /* トクリュウ事件マップ データ。自動更新はこのファイルだけを編集する。 */
-const UPDATED="2026-12-08";
+const UPDATED="2026-12-09";
 const TYPES={
   murder:{label:"強盗殺人",color:"var(--murder)",rank:4},
   robbery:{label:"強盗・強盗致傷",color:"var(--robbery)",rank:3},
@@ -43,6 +43,9 @@ const PLACES={
 };
 const S24="首都圏連続強盗（2024）";
 const CASES=[
+ {d:"2026-05-15",show:"2026年5月（12月8日報道）",basis:"headline",pref:"東京",city:"新宿区",type:"theft",
+  desc:"貴金属店の事務所に侵入し、貴金属など約1700万円相当が入った金庫2台を盗んだ疑いで、警視庁が指示役とみられる男ら2人を逮捕。グループは約130件の窃盗に関わり、被害は計約2億円に上る可能性があり、トクリュウとみられている。",
+  src:"FNNプライムオンライン（Yahoo!ニュース）",url:"https://news.yahoo.co.jp/articles/5bdfbba69461aacd6f2407c15583d4a3d1cff248"},
  {d:"1900-01-01",nodate:true,show:"報道時期未確認",basis:"headline",pref:"山形",city:"県内",type:"fraud",
   desc:"警察官を装って現金をだまし取る詐欺事件で、山形県警が台湾籍の男を逮捕した。背後に匿名・流動型犯罪グループ（トクリュウ）がいるとみられている。",
   src:"YBC山形放送（Yahoo!ニュース）",url:"https://news.yahoo.co.jp/articles/7c6165d4af08a6a89293e47e975a6994ab34b147"},
