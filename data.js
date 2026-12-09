@@ -1,5 +1,5 @@
 /* トクリュウ事件マップ データ。自動更新はこのファイルだけを編集する。 */
-const UPDATED="2026-12-09";
+const UPDATED="2026-12-10";
 const TYPES={
   murder:{label:"強盗殺人",color:"var(--murder)",rank:4},
   robbery:{label:"強盗・強盗致傷",color:"var(--robbery)",rank:3},
@@ -10,6 +10,7 @@ const TYPES={
 };
 /* 市区町村の中心付近（役所所在地の概略）。vague=市区町村不明で県の中心 */
 const PLACES={
+ "山梨|富士川町":[35.561,138.461],"宮城|仙台市太白区":[38.225,140.877],"埼玉|行田市":[36.139,139.456],
  "秋田|秋田市":[39.720,140.103],
  "熊本|益城町":[32.783,130.816],"熊本|熊本市":[32.803,130.708],
  "東京|都内":[35.69,139.69,1],
@@ -46,7 +47,7 @@ const CASES=[
  {d:"2026-05-15",show:"2026年5月（12月8日報道）",basis:"headline",pref:"東京",city:"新宿区",type:"theft",
   desc:"貴金属店の事務所に侵入し、貴金属など約1700万円相当が入った金庫2台を盗んだ疑いで、警視庁が指示役とみられる男ら2人を逮捕。グループは約130件の窃盗に関わり、被害は計約2億円に上る可能性があり、トクリュウとみられている。",
   src:"FNNプライムオンライン（Yahoo!ニュース）",url:"https://news.yahoo.co.jp/articles/5bdfbba69461aacd6f2407c15583d4a3d1cff248"},
- {d:"1900-01-01",nodate:true,show:"報道時期未確認",basis:"headline",pref:"山形",city:"県内",type:"fraud",
+ {d:"2026-10-25",show:"2026年10月（12月8日報道）",basis:"headline",pref:"山形",city:"県内",type:"fraud",
   desc:"警察官を装って現金をだまし取る詐欺事件で、山形県警が台湾籍の男を逮捕した。背後に匿名・流動型犯罪グループ（トクリュウ）がいるとみられている。",
   src:"YBC山形放送（Yahoo!ニュース）",url:"https://news.yahoo.co.jp/articles/7c6165d4af08a6a89293e47e975a6994ab34b147"},
  {d:"2026-02-12",show:"2026年2月報道",basis:"headline",pref:"鹿児島",city:"県内",type:"fraud",
@@ -113,7 +114,7 @@ const CASES=[
   desc:"80代の夫婦が粘着テープで拘束され刃物で切り付けられ、現金8万円が奪われた。",
   src:"文春オンライン",url:"https://bunshun.jp/articles/-/74630"},
  {d:"2024-10-16",show:"2024年10月16日（発覚）",pref:"神奈川",city:"横浜市青葉区",type:"murder",series:S24,
-  desc:"住宅で75歳の男性が殺害された強盗殺人事件。神奈川県警は特別捜査本部を設置。2026年11月6日、千葉地裁は実行役の被告2人に求刑どおり無期懲役を言い渡した。",
+  desc:"住宅で75歳の男性が殺害された強盗殺人事件。神奈川県警は特別捜査本部を設置。2026年11月6日、千葉地裁は実行役の被告2人に求刑どおり無期懲役を言い渡した。12月9日には横浜地裁が別の実行役の男に懲役30年を言い渡した。",
   src:"NHK",url:"https://news.web.nhk/newsweb/na/nd-20261106de71570"},
  {d:"2024-10-90",show:"2024年秋",pref:"千葉",city:"船橋市",type:"robbery",series:S24,
   desc:"住宅での強盗致傷。同市では強盗予備・住宅侵入未遂・強盗未遂も起きている。",
@@ -271,9 +272,9 @@ const CASES=[
  {d:"2026-07-10",show:"2026年7月報道",basis:"headline",pref:"山形",city:"天童市",type:"prep",
   desc:"住宅周辺を下見し強盗を準備した疑いで20代の男3人を逮捕。指示役は23歳の男とみられ、さらに上の存在も捜査。",
   src:"さくらんぼテレビ（Yahoo!ニュース）",url:"https://news.yahoo.co.jp/articles/1f65fe1d7afcbbe6e1b055c2aa4bdbb31b0856f2"},
- {d:"1900-01-01",nodate:true,show:"報道時期未確認",basis:"headline",pref:"宮城",city:"県内",type:"robbery",
-  desc:"現金を奪う目的で暴行したとして6人を逮捕。トクリュウの関与も含めて捜査。",
-  src:"ミヤギテレビ（Yahoo!ニュース）",url:"https://news.yahoo.co.jp/articles/e88ffbb1474cd81649e877a724ee9413d25f426c"},
+ {d:"1900-01-01",nodate:true,show:"報道時期未確認",pref:"宮城",city:"仙台市太白区",type:"robbery",
+  desc:"知人男性に金銭をめぐる因縁を付けて木刀などで暴行し、現金を奪おうとした疑いで男らを逮捕し、4人が起訴された。警察は匿名・流動型犯罪グループ（トクリュウ）や暴力団の関与も視野に捜査。",
+  src:"khb東日本放送",url:"https://www.khb-tv.co.jp/news/16765514"},
  {d:"2026-08-25",show:"2026年8月報道",basis:"headline",pref:"福井",city:"県内",type:"theft",
   desc:"スマートフォンなど約220万円相当を盗んだ疑いで、トクリュウの実行役とみられる男ら2人を逮捕。兵庫や香川でも同様の事件。",
   src:"福井新聞",url:"https://www.fukuishimbun.co.jp/articles/-/2683101"},
@@ -285,7 +286,7 @@ const CASES=[
   src:"サガテレビ",url:"https://www.sagatv.co.jp/news/archives/2026052123346"},
  {d:"2026-05-21",show:"2026年5月報道",basis:"headline",pref:"鹿児島",city:"県内",type:"prep",
   desc:"強盗目的でバールを用意したなどの疑いで、会社員ら男5人を逮捕・送検。トクリュウの可能性。",
-  src:"MBC南日本放送（Yahoo!ニュース）",url:"https://news.yahoo.co.jp/articles/81424e7995df9847ac27c98551f1b715b4e8355a"},
+  src:"南日本新聞",url:"https://373news.com/news/national/detail/2026052101001421/"},
  {d:"1900-01-01",nodate:true,show:"報道時期未確認",basis:"headline",pref:"山口",city:"県内",type:"theft",
   desc:"乗用車やナンバープレートを盗んだ疑いで建設作業員の男を再逮捕。トクリュウによる犯行の可能性。",
   src:"tysテレビ山口（Yahoo!ニュース）",url:"https://news.yahoo.co.jp/articles/2aab282702c52f0a3c1adbc27150b4734a5a0fcb"},
@@ -337,7 +338,7 @@ const CASES=[
  {d:"2026-11-17",show:"2026年11月17日報道",pref:"神奈川",city:"横浜市",type:"prep",basis:"headline",
   desc:"横浜市の住宅に強盗目的で入ろうとした疑いで男2人が住居侵入容疑で逮捕された。家人は事前に避難して無事で、匿流の標的になったとみられている。",
   src:"熊本日日新聞（共同通信）",url:"https://kumanichi.com/articles/2058849"},
- {d:"2026-11-19",show:"2026年11月報道",basis:"headline",pref:"山梨",city:"県内",type:"prep",
+ {d:"2026-11-19",show:"2026年11月報道",basis:"headline",pref:"山梨",city:"富士川町",type:"prep",
   desc:"バールなどを持って駐車場で強盗の準備をした疑いで、16歳の男子高校生3人が逮捕された。スマートフォンに指示役とみられる人物のメッセージが残っており、トクリュウの関与が疑われている。",
   src:"NHK",url:"https://news.web.nhk/newsweb/na/nd-20261119de78565"},
  {d:"2026-11-17",show:"2026年11月17日報道",pref:"神奈川",city:"横浜市",type:"theft",
@@ -367,11 +368,29 @@ const CASES=[
  {d:"2026-02-18",show:"2026年2月18日",basis:"headline",pref:"静岡",city:"磐田市",type:"robbery",
   desc:"質店で店主に刃物を突き付けてけがをさせた強盗致傷事件で、後に指示役と運転手役とみられる男2人も逮捕された。匿名・流動型犯罪グループの犯行とみて捜査している。",
   src:"静岡新聞アットエス",url:"https://www.at-s.com/snews/article/ats/2067019.html"},
+ {d:"2026-05-26",show:"2026年5月（12月9日報道）",pref:"愛知",city:"県内",type:"fraud",
+  desc:"高額融資の弁護士費用が必要と偽り、SNSで愛知県の女性に現金12万円を振り込ませた疑いで、香川県警が引き出し役とみられる男を再逮捕した。トクリュウによる犯行とみて捜査している。",
+  src:"KSB瀬戸内海放送",url:"https://news.ksb.co.jp/article/17117686"},
 ];
 
 /* 警察の注意情報（予兆電話・不審な電話や訪問の多発など）。サイトには発表日から30日間だけ表示される。
    kind: 予兆電話／注意情報。電話番号・個人名は書かない。 */
 const ALERTS=[
+ {d:"2026-12-09",kind:"予兆電話",pref:"埼玉",city:"行田市",
+  desc:"11月30日、行田市内に郵便局員をかたる電話。電話に出た人の名義のカードや通帳、現金が遠方の荷物管理施設に届いていると告げ、再び連絡すると話した。",
+  src:"埼玉県警察 行田警察署",url:"https://www.police.pref.saitama.lg.jp/p0300/kenke/261130yocho.html"},
+ {d:"2026-12-09",kind:"注意情報",pref:"神奈川",city:"県内",basis:"headline",
+  desc:"神奈川県警が12月9日にも特殊詐欺警報を出し、詐欺への注意を呼びかけている。",
+  src:"tvkニュース（Yahoo!ニュース）",url:"https://news.yahoo.co.jp/articles/d04068f23c6477a0d185e3f2e13d534481c5e6f1"},
+ {d:"2026-12-08",kind:"予兆電話",pref:"埼玉",city:"新座市",
+  desc:"11月30日〜12月6日の1週間に予兆電話11件。警察官を名乗るものが4件、郵便局員が3件、親族が2件、金融機関と通信会社の職員が各1件。",
+  src:"埼玉県警察 新座警察署",url:"https://www.police.pref.saitama.lg.jp/p0110/kenke/keimu/261207.html"},
+ {d:"2026-12-05",kind:"予兆電話",pref:"兵庫",city:"西宮市",
+  desc:"12月5日、携帯電話に警察官をかたる特殊詐欺の予兆電話があった。",
+  src:"西宮市（兵庫県警察発表）",url:"https://www.nishi.or.jp/kurashi/anshin/bohanjoho/chui/bouhannjouhou.html"},
+ {d:"2026-12-04",kind:"注意情報",pref:"愛知",city:"県内",basis:"headline",
+  desc:"愛知県内でニセ警察詐欺の被害が急増し、「AIで24時間監視している」などと脅す手口があると報じられた。",
+  src:"NHK",url:"https://news.web.nhk/newsweb/na/nd-20261201de84464"},
  {d:"2026-12-08",kind:"注意情報",pref:"神奈川",city:"県内",basis:"headline",
   desc:"神奈川県警が12月8日にも特殊詐欺警報を出し、詐欺への注意を呼びかけている。",
   src:"tvkニュース（Yahoo!ニュース）",url:"https://news.yahoo.co.jp/articles/19f65675b6794f91b3c3a10572f2facc3eb44479"},
