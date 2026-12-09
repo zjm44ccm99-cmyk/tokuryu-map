@@ -372,6 +372,9 @@ const CASES=[
 /* 警察の注意情報（予兆電話・不審な電話や訪問の多発など）。サイトには発表日から30日間だけ表示される。
    kind: 予兆電話／注意情報。電話番号・個人名は書かない。 */
 const ALERTS=[
+ {d:"2026-12-08",kind:"注意情報",pref:"神奈川",city:"県内",basis:"headline",
+  desc:"神奈川県警が12月8日にも特殊詐欺警報を出し、詐欺への注意を呼びかけている。",
+  src:"tvkニュース（Yahoo!ニュース）",url:"https://news.yahoo.co.jp/articles/19f65675b6794f91b3c3a10572f2facc3eb44479"},
  {d:"2026-12-08",kind:"注意情報",pref:"兵庫",city:"西宮市",
   desc:"警察官を名乗る電話からビデオ通話やSNSに誘導され、ネットバンキングで約127万円を振り込まされる被害が発生（12月7日）。5日にも警察官を名乗る予兆電話があった。",
   src:"西宮市（兵庫県警察発表）",url:"https://www.nishi.or.jp/kurashi/anshin/bohanjoho/chui/bouhannjouhou.html"},
