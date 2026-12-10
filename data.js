@@ -1,5 +1,5 @@
 /* トクリュウ事件マップ データ。自動更新はこのファイルだけを編集する。 */
-const UPDATED="2026-12-10";
+const UPDATED="2026-12-11";
 const TYPES={
   murder:{label:"強盗殺人",color:"var(--murder)",rank:4},
   robbery:{label:"強盗・強盗致傷",color:"var(--robbery)",rank:3},
@@ -10,6 +10,7 @@ const TYPES={
 };
 /* 市区町村の中心付近（役所所在地の概略）。vague=市区町村不明で県の中心 */
 const PLACES={
+ "福井|坂井市":[36.167,136.231],"和歌山|みなべ町":[33.773,135.321],
  "福島|南相馬市":[37.642,140.957],"岐阜|岐阜市":[35.423,136.761],"大阪|大阪市":[34.694,135.502],
  "山梨|富士川町":[35.561,138.461],"宮城|仙台市太白区":[38.225,140.877],"埼玉|行田市":[36.139,139.456],
  "秋田|秋田市":[39.720,140.103],
@@ -45,6 +46,9 @@ const PLACES={
 };
 const S24="首都圏連続強盗（2024）";
 const CASES=[
+ {d:"2026-06-15",show:"2026年6月（12月9日報道）",pref:"福井",city:"坂井市",type:"theft",
+  desc:"太陽光発電施設から約1700万円相当の銅線ケーブルを盗んだ疑いで、ベトナム国籍の男3人が逮捕された。警察はトクリュウの犯行とみて調べている。",
+  src:"NHK",url:"https://news.web.nhk/newsweb/na/nd-20261209de89275"},
  {d:"2023-02-15",show:"2023年2月（2026年12月10日判決報道）",basis:"headline",pref:"福島",city:"南相馬市",type:"robbery",
   desc:"住宅で高齢の夫婦が、いわゆる闇バイトで集まった3人組に襲われた強盗傷害事件。2026年12月10日、福島地裁は実行役と共謀したとされる被告に懲役12年などの判決を言い渡した。",
   src:"NHK",url:"https://news.web.nhk/newsweb/na/nd-20261210de89636"},
@@ -349,7 +353,7 @@ const CASES=[
   desc:"横浜市の住宅に強盗目的で入ろうとした疑いで男2人が住居侵入容疑で逮捕された。家人は事前に避難して無事で、匿流の標的になったとみられている。",
   src:"熊本日日新聞（共同通信）",url:"https://kumanichi.com/articles/2058849"},
  {d:"2026-11-19",show:"2026年11月報道",basis:"headline",pref:"山梨",city:"富士川町",type:"prep",
-  desc:"バールなどを持って駐車場で強盗の準備をした疑いで、16歳の男子高校生3人が逮捕された。スマートフォンに指示役とみられる人物のメッセージが残っており、トクリュウの関与が疑われている。",
+  desc:"バールなどを持って駐車場で強盗の準備をした疑いで、16歳の男子高校生3人が逮捕された。スマートフォンに指示役とみられる人物のメッセージが残っており、トクリュウの関与が疑われている。12月9日、検察は3人を甲府家庭裁判所に送致した。",
   src:"NHK",url:"https://news.web.nhk/newsweb/na/nd-20261119de78565"},
  {d:"2026-11-17",show:"2026年11月17日報道",pref:"神奈川",city:"横浜市",type:"theft",
   desc:"集合住宅に侵入して金庫を盗んだ疑いで、神奈川県警が男2人を再逮捕（指示役を含め計3人が逮捕）。匿流による強盗の標的になるおそれがあるとして、県警は住人を事前に避難させていた。",
@@ -386,6 +390,30 @@ const CASES=[
 /* 警察の注意情報（予兆電話・不審な電話や訪問の多発など）。サイトには発表日から30日間だけ表示される。
    kind: 予兆電話／注意情報。電話番号・個人名は書かない。 */
 const ALERTS=[
+ {d:"2026-12-11",kind:"注意情報",pref:"神奈川",city:"県内",basis:"headline",
+  desc:"神奈川県警が12月11日にも特殊詐欺警報を出し、詐欺への注意を呼びかけている。",
+  src:"tvkニュース（Yahoo!ニュース）",url:"https://news.yahoo.co.jp/articles/3a277081a36deea65cbdecfec3aec804c4567730"},
+ {d:"2026-12-10",kind:"注意情報",pref:"神奈川",city:"県内",basis:"headline",
+  desc:"神奈川県警が12月10日にも特殊詐欺警報を出し、詐欺への注意を呼びかけている。",
+  src:"tvkニュース（Yahoo!ニュース）",url:"https://news.yahoo.co.jp/articles/b0610338e821180bbe3262bb42c0a6075a9d2487"},
+ {d:"2026-12-10",kind:"注意情報",pref:"和歌山",city:"みなべ町",
+  desc:"警察官を名乗る電話で投資詐欺グループへの関与を疑われた70代男性が、約1400万円をだまし取られた。警察は、振り込ませたり現金を回収したりすることはないと注意を呼びかけている。",
+  src:"WBS和歌山放送",url:"https://news.wbs.co.jp/222392"},
+ {d:"2026-12-10",kind:"予兆電話",pref:"埼玉",city:"行田市",
+  desc:"12月1日、定期預金が満額になったなどと告げ、お金を預かる話をして口座を聞き出そうとする不審電話があった。留守番電話の活用を呼びかけている。",
+  src:"埼玉県警察 行田警察署",url:"https://www.police.pref.saitama.lg.jp/p0300/kenke/261201yocho.html"},
+ {d:"2026-12-09",kind:"予兆電話",pref:"埼玉",city:"鴻巣市",
+  desc:"12月3日、警察官をかたり、携帯電話の犯罪利用や口座の悪用を理由に電話番号や口座の情報を聞き出そうとする電話があった。",
+  src:"埼玉県警察 鴻巣警察署",url:"https://www.police.pref.saitama.lg.jp/p0140/yotyou081203.html"},
+ {d:"2026-12-09",kind:"予兆電話",pref:"兵庫",city:"西宮市",
+  desc:"12月9日、携帯電話に警察官をかたる予兆電話があり、固定電話にも荷物を預かっているなどと告げる不審な電話があった。",
+  src:"西宮市（兵庫県警察発表）",url:"https://www.nishi.or.jp/kurashi/anshin/bohanjoho/chui/bouhannjouhou.html"},
+ {d:"2026-12-09",kind:"注意情報",pref:"奈良",city:"県内",basis:"headline",
+  desc:"奈良県内の特殊詐欺の被害額が11月末で63億円を超え、過去最悪だった前年を上回っていると報じられた。",
+  src:"NHK",url:"https://news.web.nhk/newsweb/na/nd-20261209de89213"},
+ {d:"2026-12-08",kind:"注意情報",pref:"滋賀",city:"県内",basis:"headline",
+  desc:"滋賀県内で警察官を装う詐欺が急増し、特殊詐欺の被害は過去最悪のペースだと報じられた。",
+  src:"NHK",url:"https://news.web.nhk/newsweb/na/nd-20261208de88672"},
  {d:"2026-12-10",kind:"予兆電話",pref:"埼玉",city:"行田市",
   desc:"12月5日、配送業者をかたる自動音声が発送の不備を告げ、オペレーターにつないで氏名や生年月日、家族構成などを聞き出そうとする不審電話があった。",
   src:"埼玉県警察 行田警察署",url:"https://www.police.pref.saitama.lg.jp/p0300/kenke/261205yocho.html"},
@@ -553,6 +581,8 @@ const POLICE_LINKS={
            {name:"神奈川県警 犯罪抑止対策室（X）",url:"https://x.com/KPP_yokushi",verify:"https://www.police.pref.kanagawa.jp/about_kpp/koho/sns/twitter_list.html"}],
  "静岡":[{name:"静岡県警察 防犯情報のX（公式の案内ページ）",url:"https://www.pref.shizuoka.jp/police/kurashi/bohan/twitter-policy.html",verify:"https://www.pref.shizuoka.jp/police/about/sns/index.html"}],
  "愛知":[{name:"愛知県警 特殊詐欺の被害防止（X）",url:"https://x.com/AP_seiants",verify:"https://www.pref.aichi.jp/police/twitter/index.html"}],
+ "大阪":[{name:"大阪府警察 安まち情報（X）",url:"https://x.com/OPP_seian",verify:"https://www.police.pref.osaka.lg.jp/sogo/sns/11190.html"},
+         {name:"大阪府警察「STOP！闇バイト」（X）",url:"https://x.com/OPP_tokusagi",verify:"https://www.police.pref.osaka.lg.jp/sogo/sns/11190.html"}],
  "京都":[{name:"京都府警 特殊詐欺対策のX（公式の案内ページ）",url:"https://www.pref.kyoto.jp/fukei/site/sotai2/twitter/index.html",verify:"https://www.pref.kyoto.jp/fukei/sns.html"}],
  "広島":[{name:"広島県警察（X）",url:"https://x.com/HP_maplekun",verify:"https://www.pref.hiroshima.lg.jp/site/police/sns-unyou.html"}],
  "岡山":[{name:"岡山県警察（X）",url:"https://x.com/okayama_police",verify:"https://www.pref.okayama.jp/site/kenkei/708212.html"}]
