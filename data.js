@@ -385,11 +385,17 @@ const CASES=[
  {d:"2026-05-26",show:"2026年5月（12月9日報道）",pref:"愛知",city:"県内",type:"fraud",
   desc:"高額融資の弁護士費用が必要と偽り、SNSで愛知県の女性に現金12万円を振り込ませた疑いで、香川県警が引き出し役とみられる男を再逮捕した。トクリュウによる犯行とみて捜査している。",
   src:"KSB瀬戸内海放送",url:"https://news.ksb.co.jp/article/17117686"},
+ {d:"2026-12-09",show:"2026年12月9日",pref:"岡山",city:"岡山市南区",type:"theft",
+  desc:"孫を装う電話でだまし取られた高齢女性のキャッシュカードを使い、ATMから現金20万円を引き出して盗んだ疑いで、県外在住の夫婦が逮捕された。警察はトクリュウによる犯行とみて捜査している。",
+  src:"KSB瀬戸内海放送",url:"https://news.ksb.co.jp/article/17124748"},
 ];
 
 /* 警察の注意情報（予兆電話・不審な電話や訪問の多発など）。サイトには発表日から30日間だけ表示される。
    kind: 予兆電話／注意情報。電話番号・個人名は書かない。 */
 const ALERTS=[
+ {d:"2026-12-11",kind:"注意情報",pref:"奈良",city:"県内",
+  desc:"奈良県内の今年の特殊詐欺の被害額が、過去最悪だった2025年をすでに上回った。知事は憂慮すべき事態だとして、啓発活動を強化する考えを示した。",
+  src:"NHK",url:"https://news.web.nhk/newsweb/na/nd-20261211de90167"},
  {d:"2026-12-11",kind:"注意情報",pref:"神奈川",city:"県内",basis:"headline",
   desc:"神奈川県警が12月11日にも特殊詐欺警報を出し、詐欺への注意を呼びかけている。",
   src:"tvkニュース（Yahoo!ニュース）",url:"https://news.yahoo.co.jp/articles/3a277081a36deea65cbdecfec3aec804c4567730"},
@@ -569,6 +575,7 @@ const ALERTS=[
 /* 都道府県警察の公式SNS。県警の公式サイト（verify）でリンクが確認できたものだけを載せる。
    url は x.com のアカウントか、県警公式サイトの案内ページ。 */
 const POLICE_LINKS={
+ "島根":[{name:"島根県警察 安全安心情報（X）",url:"https://x.com/mikopi_SP",verify:"https://www.pref.shimane.lg.jp/police/sns_operational_guideline/index.html"}],
  "兵庫":[{name:"兵庫県警察（X）",url:"https://x.com/Hyogo_Police",verify:"https://www.police.pref.hyogo.lg.jp/sonota/sns.htm"}],
  "滋賀":[{name:"滋賀県警 生活安全企画課のX（公式の案内ページ）",url:"https://www.pref.shiga.lg.jp/police/pa11/15741.html",verify:"https://www.pref.shiga.lg.jp/police/pa11/15741.html"}],
  "岐阜":[{name:"岐阜県警察（X）",url:"https://x.com/Gifupolice_koho",verify:"https://www.pref.gifu.lg.jp/site/police/474833.html"}],
