@@ -1,5 +1,5 @@
 /* トクリュウ事件マップ データ。自動更新はこのファイルだけを編集する。 */
-const UPDATED="2026-12-12";
+const UPDATED="2026-12-13";
 const TYPES={
   murder:{label:"強盗殺人",color:"var(--murder)",rank:4},
   robbery:{label:"強盗・強盗致傷",color:"var(--robbery)",rank:3},
@@ -10,6 +10,7 @@ const TYPES={
 };
 /* 市区町村の中心付近（役所所在地の概略）。vague=市区町村不明で県の中心 */
 const PLACES={
+ "三重|鈴鹿市":[34.882,136.584],"神奈川|平塚市":[35.335,139.349],"沖縄|沖縄市":[26.334,127.806],
  "福井|坂井市":[36.167,136.231],"和歌山|みなべ町":[33.773,135.321],
  "福島|南相馬市":[37.642,140.957],"岐阜|岐阜市":[35.423,136.761],"大阪|大阪市":[34.694,135.502],
  "山梨|富士川町":[35.561,138.461],"宮城|仙台市太白区":[38.225,140.877],"埼玉|行田市":[36.139,139.456],
@@ -46,6 +47,12 @@ const PLACES={
 };
 const S24="首都圏連続強盗（2024）";
 const CASES=[
+ {d:"2026-12-11",show:"2026年12月11日報道",basis:"headline",pref:"三重",city:"鈴鹿市",type:"prep",
+  desc:"3人組が住宅の窓を割って侵入し、在宅に気づいて逃走した様子が防犯カメラに写っていた。トクリュウによる犯行も視野に捜査が行われていると報じられた。",
+  src:"CBCテレビ（Yahoo!ニュース）",url:"https://news.yahoo.co.jp/articles/f47b5e3971a77a0780a64b3349c1fa45df3e6906"},
+ {d:"2026-12-09",show:"2026年12月9日報道",basis:"headline",pref:"神奈川",city:"平塚市",type:"theft",
+  desc:"中古品の買い取り店に侵入して商品を盗んだ疑いの事件で、闇バイトの実行役を集めたとみられる30歳の男を、神奈川など3府県警の合同捜査本部が再逮捕した。",
+  src:"神奈川新聞",url:"https://www.kanaloco.jp/news/social/case/article-1327417.html"},
  {d:"2026-06-15",show:"2026年6月（12月9日報道）",pref:"福井",city:"坂井市",type:"theft",
   desc:"太陽光発電施設から約1700万円相当の銅線ケーブルを盗んだ疑いで、ベトナム国籍の男3人が逮捕された。警察はトクリュウの犯行とみて調べている。",
   src:"NHK",url:"https://news.web.nhk/newsweb/na/nd-20261209de89275"},
@@ -76,7 +83,7 @@ const CASES=[
  {d:"1900-01-01",nodate:true,show:"報道時期未確認",basis:"headline",pref:"新潟",city:"新潟市",type:"fraud",
   desc:"新潟市の70代女性が宅配便で送らされた現金400万円を受け取ったとして、トクリュウの「受け子」役とみられる静岡県在住の男が逮捕された。",
   src:"TeNYテレビ新潟（Yahoo!ニュース）",url:"https://news.yahoo.co.jp/articles/202751e2232b659de3242bb871b0d59bb8e65756"},
- {d:"1900-01-01",nodate:true,show:"報道時期未確認",basis:"headline",pref:"新潟",city:"長岡市",type:"fraud",
+ {d:"2026-05-28",show:"2026年5月28日報道",basis:"headline",pref:"新潟",city:"長岡市",type:"fraud",
   desc:"警察官を装い「紙幣の番号を調べる」と現金を引き出させようとした詐欺未遂の疑いで、中国籍の男が逮捕された。トクリュウの関与が疑われている。",
   src:"BSN新潟放送（Yahoo!ニュース）",url:"https://news.yahoo.co.jp/articles/987c1cc6eab45c45ffd59416053eab9a985ed10f"},
  {d:"2025-10-15",show:"2025年10月",basis:"headline",pref:"新潟",city:"佐渡市",type:"fraud",
@@ -396,6 +403,12 @@ const CASES=[
 /* 警察の注意情報（予兆電話・不審な電話や訪問の多発など）。サイトには発表日から30日間だけ表示される。
    kind: 予兆電話／注意情報。電話番号・個人名は書かない。 */
 const ALERTS=[
+ {d:"2026-12-13",kind:"注意情報",pref:"沖縄",city:"沖縄市",
+  desc:"県外の警察官などを名乗り、詐欺事件の容疑者になるといった嘘で会社代表の60代男性から約500万円をだまし取る被害があり、沖縄署が注意を呼びかけている。",
+  src:"琉球新報",url:"https://ryukyushimpo.jp/national/entry-5637229.html"},
+ {d:"2026-12-12",kind:"注意情報",pref:"神奈川",city:"県内",basis:"headline",
+  desc:"神奈川県警が12月12日にも特殊詐欺警報を出し、詐欺への注意を呼びかけている。",
+  src:"tvkニュース（Yahoo!ニュース）",url:"https://news.yahoo.co.jp/articles/7b26343ba09de87bcdc524de4a74f680dd06bb81"},
  {d:"2026-12-11",kind:"注意情報",pref:"山口",city:"県内",
   desc:"県の防災担当職員を装って、電話で家族の状況や住所を聞き出そうとする事案が寄せられている。県は即答せず担当課に確認するよう呼びかけている。",
   src:"山口県",url:"https://www.pref.yamaguchi.lg.jp/press/373542.html"},
@@ -584,6 +597,7 @@ const ALERTS=[
 /* 都道府県警察の公式SNS。県警の公式サイト（verify）でリンクが確認できたものだけを載せる。
    url は x.com のアカウントか、県警公式サイトの案内ページ。 */
 const POLICE_LINKS={
+ "熊本":[{name:"熊本県警 犯罪抑止対策室（X）",url:"https://x.com/kumapp_hanyoku",verify:"https://www.pref.kumamoto.jp/site/police/51977.html"}],
  "島根":[{name:"島根県警察 安全安心情報（X）",url:"https://x.com/mikopi_SP",verify:"https://www.pref.shimane.lg.jp/police/sns_operational_guideline/index.html"}],
  "兵庫":[{name:"兵庫県警察（X）",url:"https://x.com/Hyogo_Police",verify:"https://www.police.pref.hyogo.lg.jp/sonota/sns.htm"}],
  "滋賀":[{name:"滋賀県警 生活安全企画課のX（公式の案内ページ）",url:"https://www.pref.shiga.lg.jp/police/pa11/15741.html",verify:"https://www.pref.shiga.lg.jp/police/pa11/15741.html"}],
