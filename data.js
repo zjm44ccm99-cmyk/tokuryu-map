@@ -1,5 +1,5 @@
 /* トクリュウ事件マップ データ。自動更新はこのファイルだけを編集する。 */
-const UPDATED="2026-12-11";
+const UPDATED="2026-12-12";
 const TYPES={
   murder:{label:"強盗殺人",color:"var(--murder)",rank:4},
   robbery:{label:"強盗・強盗致傷",color:"var(--robbery)",rank:3},
@@ -79,7 +79,7 @@ const CASES=[
  {d:"1900-01-01",nodate:true,show:"報道時期未確認",basis:"headline",pref:"新潟",city:"長岡市",type:"fraud",
   desc:"警察官を装い「紙幣の番号を調べる」と現金を引き出させようとした詐欺未遂の疑いで、中国籍の男が逮捕された。トクリュウの関与が疑われている。",
   src:"BSN新潟放送（Yahoo!ニュース）",url:"https://news.yahoo.co.jp/articles/987c1cc6eab45c45ffd59416053eab9a985ed10f"},
- {d:"1900-01-01",nodate:true,show:"報道時期未確認",basis:"headline",pref:"新潟",city:"佐渡市",type:"fraud",
+ {d:"2025-10-15",show:"2025年10月",basis:"headline",pref:"新潟",city:"佐渡市",type:"fraud",
   desc:"特殊詐欺の被害金とみられる現金2430万円を、コンテナの上に置かせて回収した疑いで台湾出身の男が逮捕された。トクリュウの受け子とみられる。",
   src:"UX新潟テレビ21（dメニューニュース）",url:"https://topics.smt.docomo.ne.jp/article/uxtv/region/uxtv-2657810"},
  {d:"2026-02-15",show:"2026年2月（12月2日起訴報道）",pref:"秋田",city:"秋田市",type:"robbery",
@@ -258,7 +258,7 @@ const CASES=[
   src:"産経新聞（Infoseek）",url:"https://news.infoseek.co.jp/article/sankein__affairs_crime_2TRASY63DFLXVKCBA3I33GERIM/"},
  {d:"2026-09-10",show:"2026年9月報道",pref:"神奈川",city:"川崎市宮前区",type:"robbery",
   desc:"駐車場で面識のない40代男性を棒で襲い、現金約700万円を奪った強盗傷害。男性は全治約1か月の重傷。24歳の男を逮捕し、トクリュウの犯行も視野に捜査。",
-  src:"tvkニュース（Yahoo!ニュース）",url:"https://news.yahoo.co.jp/articles/6971f40f9d7dcb83cc5042580b7997878998058a"},
+  src:"テレビ朝日系（ANN・KSB）",url:"https://news.ksb.co.jp/ann/article/16888062"},
  {d:"2024-10-21",show:"2024年10月報道",basis:"headline",pref:"山口",city:"県内",type:"prep",
   desc:"強盗を準備した疑いで少年らを逮捕。警察はトクリュウとの関連を調べている。",
   src:"日本経済新聞",url:"https://www.nikkei.com/article/DGXZQOUE21AE00R21C24A0000000/"},
@@ -388,11 +388,20 @@ const CASES=[
  {d:"2026-12-09",show:"2026年12月9日",pref:"岡山",city:"岡山市南区",type:"theft",
   desc:"孫を装う電話でだまし取られた高齢女性のキャッシュカードを使い、ATMから現金20万円を引き出して盗んだ疑いで、県外在住の夫婦が逮捕された。警察はトクリュウによる犯行とみて捜査している。",
   src:"KSB瀬戸内海放送",url:"https://news.ksb.co.jp/article/17124748"},
+ {d:"1900-01-01",nodate:true,show:"報道時期未確認",basis:"headline",pref:"鹿児島",city:"県内",type:"fraud",
+  desc:"警察官を装う「ニセ警察詐欺」に関わった詐欺の疑いで、鹿児島県警姶良署が男を逮捕した。匿流の受け子役の可能性がある。",
+  src:"南日本新聞",url:"https://373news.com/news/local/detail/244197"},
 ];
 
 /* 警察の注意情報（予兆電話・不審な電話や訪問の多発など）。サイトには発表日から30日間だけ表示される。
    kind: 予兆電話／注意情報。電話番号・個人名は書かない。 */
 const ALERTS=[
+ {d:"2026-12-11",kind:"注意情報",pref:"山口",city:"県内",
+  desc:"県の防災担当職員を装って、電話で家族の状況や住所を聞き出そうとする事案が寄せられている。県は即答せず担当課に確認するよう呼びかけている。",
+  src:"山口県",url:"https://www.pref.yamaguchi.lg.jp/press/373542.html"},
+ {d:"2026-12-11",kind:"注意情報",pref:"徳島",city:"県内",
+  desc:"徳島県内の複数の市で、市長をかたってLINEの情報を求める不審なメールが確認され、各市が注意を呼びかけている。",
+  src:"NHK",url:"https://news.web.nhk/newsweb/na/nd-20261211de90375"},
  {d:"2026-12-11",kind:"注意情報",pref:"奈良",city:"県内",
   desc:"奈良県内の今年の特殊詐欺の被害額が、過去最悪だった2025年をすでに上回った。知事は憂慮すべき事態だとして、啓発活動を強化する考えを示した。",
   src:"NHK",url:"https://news.web.nhk/newsweb/na/nd-20261211de90167"},
@@ -591,6 +600,7 @@ const POLICE_LINKS={
  "大阪":[{name:"大阪府警察 安まち情報（X）",url:"https://x.com/OPP_seian",verify:"https://www.police.pref.osaka.lg.jp/sogo/sns/11190.html"},
          {name:"大阪府警察「STOP！闇バイト」（X）",url:"https://x.com/OPP_tokusagi",verify:"https://www.police.pref.osaka.lg.jp/sogo/sns/11190.html"}],
  "京都":[{name:"京都府警 特殊詐欺対策のX（公式の案内ページ）",url:"https://www.pref.kyoto.jp/fukei/site/sotai2/twitter/index.html",verify:"https://www.pref.kyoto.jp/fukei/sns.html"}],
+ "山口":[{name:"山口県警察（X）",url:"https://x.com/YamaguchiPolice",verify:"https://www.pref.yamaguchi.lg.jp/site/police/10112.html"}],
  "広島":[{name:"広島県警察（X）",url:"https://x.com/HP_maplekun",verify:"https://www.pref.hiroshima.lg.jp/site/police/sns-unyou.html"}],
  "岡山":[{name:"岡山県警察（X）",url:"https://x.com/okayama_police",verify:"https://www.pref.okayama.jp/site/kenkei/708212.html"}]
 };
