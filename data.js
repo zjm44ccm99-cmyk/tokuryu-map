@@ -1,5 +1,5 @@
 /* トクリュウ事件マップ データ。自動更新はこのファイルだけを編集する。 */
-const UPDATED="2026-12-13";
+const UPDATED="2026-12-14";
 const TYPES={
   murder:{label:"強盗殺人",color:"var(--murder)",rank:4},
   robbery:{label:"強盗・強盗致傷",color:"var(--robbery)",rank:3},
@@ -10,6 +10,7 @@ const TYPES={
 };
 /* 市区町村の中心付近（役所所在地の概略）。vague=市区町村不明で県の中心 */
 const PLACES={
+ "埼玉|草加市":[35.826,139.805],"秋田|県内":[39.72,140.10,1],
  "三重|鈴鹿市":[34.882,136.584],"神奈川|平塚市":[35.335,139.349],"沖縄|沖縄市":[26.334,127.806],
  "福井|坂井市":[36.167,136.231],"和歌山|みなべ町":[33.773,135.321],
  "福島|南相馬市":[37.642,140.957],"岐阜|岐阜市":[35.423,136.761],"大阪|大阪市":[34.694,135.502],
@@ -403,6 +404,24 @@ const CASES=[
 /* 警察の注意情報（予兆電話・不審な電話や訪問の多発など）。サイトには発表日から30日間だけ表示される。
    kind: 予兆電話／注意情報。電話番号・個人名は書かない。 */
 const ALERTS=[
+ {d:"2026-12-13",kind:"注意情報",pref:"山形",city:"県内",basis:"headline",
+  desc:"山形県内の特殊詐欺被害が11億円を超えて過去最悪となり、LINEで偽の逮捕状を送るニセ警察の手口もある。県警は対策のポータルサイトを開設した。",
+  src:"山形新聞",url:"https://www.yamagata-np.jp/news/202612/13/kj_2026121300294.php"},
+ {d:"2026-12-12",kind:"注意情報",pref:"秋田",city:"県内",basis:"headline",
+  desc:"年末にかけて特殊詐欺の被害が広がるおそれがあるとして、秋田県警が警戒を呼びかけている。",
+  src:"秋田魁新報",url:"https://www.sakigake.jp/news/article/20261212AK0046/"},
+ {d:"2026-12-11",kind:"予兆電話",pref:"埼玉",city:"草加市",
+  desc:"警察官をかたり、詐欺の疑いがかかっていると告げて、SNSのビデオ通話などで偽の警察手帳や逮捕状を見せ、送金させようとする電話が確認されている。草加署が注意を呼びかけている。",
+  src:"埼玉県警察（草加警察署）",url:"https://www.police.pref.saitama.lg.jp/p0120/20261209nisekeisatu.html"},
+ {d:"2026-12-11",kind:"予兆電話",pref:"埼玉",city:"草加市",
+  desc:"郵便局や配送業者を名乗り、荷物から不審な物が見つかったとして警察官役に電話をつなぎ、SNSに誘導して送金を迫る手口が確認されている。",
+  src:"埼玉県警察（草加警察署）",url:"https://www.police.pref.saitama.lg.jp/p0120/20261209nimotufusin.html"},
+ {d:"2026-12-11",kind:"予兆電話",pref:"埼玉",city:"新座市",
+  desc:"12月9日、市役所職員を名乗り、封筒が届いたかや利用している銀行を尋ねる還付金詐欺の電話があった。ATM操作の指示や、カードを受け取りに来る手口に注意を呼びかけている。",
+  src:"埼玉県警察（新座警察署）",url:"https://www.police.pref.saitama.lg.jp/p0110/kenke/keimu/261209.html"},
+ {d:"2026-12-10",kind:"予兆電話",pref:"兵庫",city:"西宮市",
+  desc:"12月10日、携帯電話に宅配業者をかたる特殊詐欺の予兆電話があった。",
+  src:"西宮市",url:"https://www.nishi.or.jp/kurashi/anshin/bohanjoho/chui/bouhannjouhou.html"},
  {d:"2026-12-13",kind:"注意情報",pref:"沖縄",city:"沖縄市",
   desc:"県外の警察官などを名乗り、詐欺事件の容疑者になるといった嘘で会社代表の60代男性から約500万円をだまし取る被害があり、沖縄署が注意を呼びかけている。",
   src:"琉球新報",url:"https://ryukyushimpo.jp/national/entry-5637229.html"},
@@ -597,6 +616,8 @@ const ALERTS=[
 /* 都道府県警察の公式SNS。県警の公式サイト（verify）でリンクが確認できたものだけを載せる。
    url は x.com のアカウントか、県警公式サイトの案内ページ。 */
 const POLICE_LINKS={
+ "北海道":[{name:"北海道警察 防犯情報発信室のX（公式の案内ページ）",url:"https://www.police.pref.hokkaido.lg.jp/sns/sns.html",verify:"https://www.police.pref.hokkaido.lg.jp/sns/sns.html"}],
+ "宮城":[{name:"宮城県警 生活安全企画課（X）",url:"https://x.com/miyagi_hanyoku",verify:"https://www.police.pref.miyagi.jp/seian/pdf/unyouporisi.pdf"}],
  "熊本":[{name:"熊本県警 犯罪抑止対策室（X）",url:"https://x.com/kumapp_hanyoku",verify:"https://www.pref.kumamoto.jp/site/police/51977.html"}],
  "島根":[{name:"島根県警察 安全安心情報（X）",url:"https://x.com/mikopi_SP",verify:"https://www.pref.shimane.lg.jp/police/sns_operational_guideline/index.html"}],
  "兵庫":[{name:"兵庫県警察（X）",url:"https://x.com/Hyogo_Police",verify:"https://www.police.pref.hyogo.lg.jp/sonota/sns.htm"}],
