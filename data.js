@@ -10,6 +10,7 @@ const TYPES={
 };
 /* 市区町村の中心付近（役所所在地の概略）。vague=市区町村不明で県の中心 */
 const PLACES={
+ "北海道|札幌市厚別区":[43.036,141.475],"群馬|前橋市":[36.389,139.063],
  "埼玉|草加市":[35.826,139.805],"秋田|県内":[39.72,140.10,1],
  "三重|鈴鹿市":[34.882,136.584],"神奈川|平塚市":[35.335,139.349],"沖縄|沖縄市":[26.334,127.806],
  "福井|坂井市":[36.167,136.231],"和歌山|みなべ町":[33.773,135.321],
@@ -48,6 +49,9 @@ const PLACES={
 };
 const S24="首都圏連続強盗（2024）";
 const CASES=[
+ {d:"2026-09-28",show:"2026年9月28日ごろ",pref:"北海道",city:"札幌市厚別区",type:"fraud",
+  desc:"区役所職員や郵便局員を装い高齢女性から通帳をだまし取ろうとした詐欺未遂事件で、指示役とみられる男を12月1日に逮捕した。警察はトクリュウの関与も含めて調べている。",
+  src:"UHB北海道文化放送",url:"https://www.uhb.jp/news/single.html?id=64011"},
  {d:"2026-12-11",show:"2026年12月11日報道",basis:"headline",pref:"三重",city:"鈴鹿市",type:"prep",
   desc:"3人組が住宅の窓を割って侵入し、在宅に気づいて逃走した様子が防犯カメラに写っていた。トクリュウによる犯行も視野に捜査が行われていると報じられた。",
   src:"CBCテレビ（Yahoo!ニュース）",url:"https://news.yahoo.co.jp/articles/f47b5e3971a77a0780a64b3349c1fa45df3e6906"},
@@ -404,6 +408,15 @@ const CASES=[
 /* 警察の注意情報（予兆電話・不審な電話や訪問の多発など）。サイトには発表日から30日間だけ表示される。
    kind: 予兆電話／注意情報。電話番号・個人名は書かない。 */
 const ALERTS=[
+ {d:"2026-12-14",kind:"予兆電話",pref:"群馬",city:"前橋市",
+  desc:"警察官をかたり「捜査している」と告げる電話や、郵便局を名乗って警察に転送する電話が市内で確認されている。",
+  src:"前橋市の防犯情報",url:"https://maebashi-city.site.ktaiwork.jp/2026/12/14/%E3%80%90%E7%89%B9%E6%AE%8A%E8%A9%90%E6%AC%BA%E3%80%91%E8%AD%A6%E5%AF%9F%E5%AE%98%E3%82%92%E9%A8%99%E3%82%8B%E8%A9%90%E6%AC%BA%E9%9B%BB%E8%A9%B1%E3%81%AB%E6%B3%A8%E6%84%8F%EF%BC%81-5/"},
+ {d:"2026-12-14",kind:"注意情報",pref:"神奈川",city:"横浜市港北区",
+  desc:"区内で11月30日〜12月6日に特殊詐欺が5件確認され、警察はSNSやビデオ通話で逮捕状などを示すことはないと注意を呼びかけている。",
+  src:"タウンニュース",url:"https://www.townnews.co.jp/0103/2026/12/14/866801.html"},
+ {d:"2026-12-14",kind:"注意情報",pref:"神奈川",city:"県内",basis:"headline",
+  desc:"神奈川県内に特殊詐欺警報が出ている（12月14日午前11時半現在）。",
+  src:"tvkニュース（Yahoo!ニュース）",url:"https://news.yahoo.co.jp/articles/4b6176160e1855e06952fee2f733aad29353d9f0"},
  {d:"2026-12-13",kind:"注意情報",pref:"山形",city:"県内",basis:"headline",
   desc:"山形県内の特殊詐欺被害が11億円を超えて過去最悪となり、LINEで偽の逮捕状を送るニセ警察の手口もある。県警は対策のポータルサイトを開設した。",
   src:"山形新聞",url:"https://www.yamagata-np.jp/news/202612/13/kj_2026121300294.php"},
@@ -616,6 +629,7 @@ const ALERTS=[
 /* 都道府県警察の公式SNS。県警の公式サイト（verify）でリンクが確認できたものだけを載せる。
    url は x.com のアカウントか、県警公式サイトの案内ページ。 */
 const POLICE_LINKS={
+ "茨城":[{name:"茨城県警察【特殊詐欺対策】のX（公式の案内ページ）",url:"https://www.pref.ibaraki.jp/kenkei/under/public_sns.html",verify:"https://www.pref.ibaraki.jp/kenkei/under/public_sns.html"}],
  "北海道":[{name:"北海道警察 防犯情報発信室のX（公式の案内ページ）",url:"https://www.police.pref.hokkaido.lg.jp/sns/sns.html",verify:"https://www.police.pref.hokkaido.lg.jp/sns/sns.html"}],
  "宮城":[{name:"宮城県警 生活安全企画課（X）",url:"https://x.com/miyagi_hanyoku",verify:"https://www.police.pref.miyagi.jp/seian/pdf/unyouporisi.pdf"}],
  "熊本":[{name:"熊本県警 犯罪抑止対策室（X）",url:"https://x.com/kumapp_hanyoku",verify:"https://www.pref.kumamoto.jp/site/police/51977.html"}],
