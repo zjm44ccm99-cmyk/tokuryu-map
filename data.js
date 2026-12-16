@@ -1,5 +1,5 @@
 /* トクリュウ事件マップ データ。自動更新はこのファイルだけを編集する。 */
-const UPDATED="2026-12-15";
+const UPDATED="2026-12-16";
 const TYPES={
   murder:{label:"強盗殺人",color:"var(--murder)",rank:4},
   robbery:{label:"強盗・強盗致傷",color:"var(--robbery)",rank:3},
@@ -10,6 +10,10 @@ const TYPES={
 };
 /* 市区町村の中心付近（役所所在地の概略）。vague=市区町村不明で県の中心 */
 const PLACES={
+ "山梨|南アルプス市":[35.608,138.465],
+ "静岡|静岡市":[34.976,138.383],
+ "北海道|道内":[43.06,142.8,1],
+ "山口|下松市":[34.015,131.870],
  "北海道|札幌市厚別区":[43.036,141.475],"群馬|前橋市":[36.389,139.063],
  "埼玉|草加市":[35.826,139.805],"秋田|県内":[39.72,140.10,1],
  "三重|鈴鹿市":[34.882,136.584],"神奈川|平塚市":[35.335,139.349],"沖縄|沖縄市":[26.334,127.806],
@@ -49,6 +53,15 @@ const PLACES={
 };
 const S24="首都圏連続強盗（2024）";
 const CASES=[
+ {d:"2026-12-15",show:"2026年12月15日報道",pref:"山口",city:"下松市",type:"robbery",
+  desc:"2024年に下松市の会社事務所が狙われた強盗傷害事件で、闇バイトで集まった実行役に指示したとされる被告に、山口地裁が懲役11年の判決を言い渡した。",
+  src:"NHK",url:"https://news.web.nhk/newsweb/na/nd-20261215de91922"},
+ {d:"2026-12-15",show:"2026年12月報道",basis:"headline",pref:"大阪",city:"府内",type:"prep",
+  desc:"高級時計店への強盗を準備した疑いで、大分県の男5人が逮捕された。スタンガンやバールを用意していたとされ、トクリュウとみられている。",
+  src:"ABCニュース（Yahoo!ニュース）",url:"https://news.yahoo.co.jp/articles/13fba83dce113905a8d1fcc277e119fcc68daba6"},
+ {d:"1900-01-01",nodate:true,show:"報道時期未確認",pref:"北海道",city:"道内",type:"fraud",
+  desc:"金融機関の職員を装って石狩地方の高齢女性からキャッシュカードをだまし取り、現金を引き出した疑いで男女2人を逮捕。警察はトクリュウが関与しているとみて調べている。",
+  src:"HTB北海道テレビ",url:"https://www.htb.co.jp/news/archives_36969.html"},
  {d:"2025-11-04",show:"2025年11月4日",pref:"栃木",city:"小山市",type:"robbery",
   desc:"住宅に押し入り住人の女性にけがをさせてスマートフォンを奪った強盗傷害事件で、闇バイトで集まったトクリュウの犯行とみて、警察が関係者を相次いで逮捕した。",
   src:"とちぎテレビ",url:"https://www.tochigi-tv.jp/news2/page.php?id=295780"},
@@ -57,7 +70,7 @@ const CASES=[
   src:"UHB北海道文化放送",url:"https://www.uhb.jp/news/single.html?id=64011"},
  {d:"2026-12-11",show:"2026年12月11日報道",basis:"headline",pref:"三重",city:"鈴鹿市",type:"prep",
   desc:"3人組が住宅の窓を割って侵入し、在宅に気づいて逃走した様子が防犯カメラに写っていた。トクリュウによる犯行も視野に捜査が行われていると報じられた。",
-  src:"CBCテレビ（Yahoo!ニュース）",url:"https://news.yahoo.co.jp/articles/f47b5e3971a77a0780a64b3349c1fa45df3e6906"},
+  src:"NHK",url:"https://news.web.nhk/newsweb/na/nd-20261215de91985"},
  {d:"2026-12-09",show:"2026年12月9日報道",basis:"headline",pref:"神奈川",city:"平塚市",type:"theft",
   desc:"中古品の買い取り店に侵入して商品を盗んだ疑いの事件で、闇バイトの実行役を集めたとみられる30歳の男を、神奈川など3府県警の合同捜査本部が再逮捕した。",
   src:"神奈川新聞",url:"https://www.kanaloco.jp/news/social/case/article-1327417.html"},
@@ -411,6 +424,30 @@ const CASES=[
 /* 警察の注意情報（予兆電話・不審な電話や訪問の多発など）。サイトには発表日から30日間だけ表示される。
    kind: 予兆電話／注意情報。電話番号・個人名は書かない。 */
 const ALERTS=[
+ {d:"2026-12-16",kind:"予兆電話",pref:"埼玉",city:"新座市",
+  desc:"12月7日〜13日の1週間に予兆電話15件。警察官を名乗るものが7件、郵便局員が4件などで、荷物や口座の悪用を理由に不安をあおる。",
+  src:"埼玉県警察（新座警察署）",url:"https://www.police.pref.saitama.lg.jp/p0110/kenke/keimu/261214.html"},
+ {d:"2026-12-16",kind:"注意情報",pref:"山梨",city:"南アルプス市",
+  desc:"警察官や検察官を名乗る電話の指示に従った60代男性が多額をだまし取られ、県警が注意を呼びかけている。",
+  src:"NHK",url:"https://news.web.nhk/newsweb/na/nd-20261216de92655"},
+ {d:"2026-12-15",kind:"予兆電話",pref:"埼玉",city:"鴻巣市",
+  desc:"12月7日〜9日に鴻巣警察署管内（鴻巣市・北本市）で予兆電話11件。郵便局などを名乗るものが5件と最も多い。",
+  src:"埼玉県警察（鴻巣警察署）",url:"https://www.police.pref.saitama.lg.jp/p0140/yotyou081207-.html"},
+ {d:"2026-12-15",kind:"注意情報",pref:"静岡",city:"静岡市",
+  desc:"年金支給日に合わせて警察署員らが金融機関で注意を呼びかけた。県内の今年の特殊詐欺はおよそ800件、被害額は67億円余りと報じられた。",
+  src:"LOOK 静岡朝日テレビ",url:"https://look.satv.co.jp/content_news/incident/105601"},
+ {d:"2026-12-11",kind:"予兆電話",pref:"埼玉",city:"杉戸町",
+  desc:"日本郵政や家電量販店をかたる不審な電話が町内の住宅で確認された。",
+  src:"埼玉県警察（杉戸警察署）",url:"https://www.police.pref.saitama.lg.jp/p0380/kenke/sugitotokusyusagi20261211.html"},
+ {d:"2026-12-11",kind:"予兆電話",pref:"兵庫",city:"西宮市",
+  desc:"12月11日、郵便局を名乗る予兆電話があった。",
+  src:"西宮市（兵庫県警察発表）",url:"https://www.nishi.or.jp/kurashi/anshin/bohanjoho/chui/bouhannjouhou.html"},
+ {d:"2026-12-10",kind:"予兆電話",pref:"埼玉",city:"宮代町",
+  desc:"日本郵便をかたる特殊詐欺の予兆電話とみられる不審な電話が町内の住宅で確認された。",
+  src:"埼玉県警察（杉戸警察署）",url:"https://www.police.pref.saitama.lg.jp/p0380/kenke/sugitosokusyusagi20261210.html"},
+ {d:"2026-12-04",kind:"注意情報",pref:"山梨",city:"県内",
+  desc:"県内で11月に確認された不審な電話は150件、電話詐欺などの被害は13件。警察官をかたる詐欺が特に急増しているとして県警が注意を呼びかけている。",
+  src:"山梨県警察",url:"https://www.pref.yamanashi.jp/police/kurashi/sagi/denwasagi.html"},
  {d:"2026-12-14",kind:"注意情報",pref:"長野",city:"県内",
   desc:"県内の特殊詐欺被害が2026年11月末までで38億5000万円余りとなり、前年1年間を上回って過去最悪になったと県警のまとめで報じられた。",
   src:"NHK",url:"https://news.web.nhk/newsweb/na/nd-20261214de90993"},
@@ -635,6 +672,8 @@ const ALERTS=[
 /* 都道府県警察の公式SNS。県警の公式サイト（verify）でリンクが確認できたものだけを載せる。
    url は x.com のアカウントか、県警公式サイトの案内ページ。 */
 const POLICE_LINKS={
+ "三重":[{name:"三重県警察広報室（X）",url:"https://x.com/Mpp_mie",verify:"https://www.police.pref.mie.jp/tw_unyou_pori.pdf"}],
+ "長野":[{name:"長野県警察（X）",url:"https://x.com/police_nagano",verify:"https://www.pref.nagano.lg.jp/police/oshirase/oshirase/saiyo.html"}],
  "茨城":[{name:"茨城県警察【特殊詐欺対策】のX（公式の案内ページ）",url:"https://www.pref.ibaraki.jp/kenkei/under/public_sns.html",verify:"https://www.pref.ibaraki.jp/kenkei/under/public_sns.html"}],
  "北海道":[{name:"北海道警察 防犯情報発信室のX（公式の案内ページ）",url:"https://www.police.pref.hokkaido.lg.jp/sns/sns.html",verify:"https://www.police.pref.hokkaido.lg.jp/sns/sns.html"}],
  "宮城":[{name:"宮城県警 生活安全企画課（X）",url:"https://x.com/miyagi_hanyoku",verify:"https://www.police.pref.miyagi.jp/seian/pdf/unyouporisi.pdf"}],
