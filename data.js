@@ -1,5 +1,5 @@
 /* トクリュウ事件マップ データ。自動更新はこのファイルだけを編集する。 */
-const UPDATED="2026-12-16";
+const UPDATED="2026-12-17";
 const TYPES={
   murder:{label:"強盗殺人",color:"var(--murder)",rank:4},
   robbery:{label:"強盗・強盗致傷",color:"var(--robbery)",rank:3},
@@ -10,6 +10,7 @@ const TYPES={
 };
 /* 市区町村の中心付近（役所所在地の概略）。vague=市区町村不明で県の中心 */
 const PLACES={
+ "島根|浜田市":[34.899,132.080],"愛媛|松山市":[33.839,132.766],
  "山梨|南アルプス市":[35.608,138.465],
  "静岡|静岡市":[34.976,138.383],
  "北海道|道内":[43.06,142.8,1],
@@ -53,6 +54,9 @@ const PLACES={
 };
 const S24="首都圏連続強盗（2024）";
 const CASES=[
+ {d:"2026-12-16",show:"2026年12月16日報道",basis:"headline",pref:"山形",city:"県内",type:"fraud",
+  desc:"山形県内の企業などのインターネット口座から預金が相次いで不正送金された事件で、ベトナム人数十人のグループの関与が浮かび、「外国人トクリュウ」の実態として報じられた。",
+  src:"NHK",url:"https://news.web.nhk/newsweb/na/nd-20261216de92385"},
  {d:"2026-12-15",show:"2026年12月15日報道",pref:"山口",city:"下松市",type:"robbery",
   desc:"2024年に下松市の会社事務所が狙われた強盗傷害事件で、闇バイトで集まった実行役に指示したとされる被告に、山口地裁が懲役11年の判決を言い渡した。",
   src:"NHK",url:"https://news.web.nhk/newsweb/na/nd-20261215de91922"},
@@ -424,6 +428,30 @@ const CASES=[
 /* 警察の注意情報（予兆電話・不審な電話や訪問の多発など）。サイトには発表日から30日間だけ表示される。
    kind: 予兆電話／注意情報。電話番号・個人名は書かない。 */
 const ALERTS=[
+ {d:"2026-12-16",kind:"予兆電話",pref:"群馬",city:"前橋市",
+  desc:"大手配送業者をかたる自動音声の不審電話が、市内の固定電話に多数かかっている。応じずに切り、家族や警察に相談を。",
+  src:"前橋市",url:"https://maebashi-city.site.ktaiwork.jp/2026/12/16/%E3%80%90%E7%89%B9%E6%AE%8A%E8%A9%90%E6%AC%BA%E3%80%91%E9%85%8D%E9%80%81%E6%A5%AD%E8%80%85%E3%82%92%E9%A8%99%E3%82%8B%E4%B8%8D%E5%AF%A9%E9%9B%BB%E8%A9%B1%E3%81%AB%E6%B3%A8%E6%84%8F%EF%BC%81/"},
+ {d:"2026-12-16",kind:"予兆電話",pref:"大阪",city:"枚方市",
+  desc:"市内で個人情報などを聞き出そうとするアポ電が多発している。12月14日には配送業者をかたり荷物が止まっていると告げる電話があった。",
+  src:"枚方市",url:"https://www.city.hirakata.osaka.jp/kikikanri/0000034008.html"},
+ {d:"2026-12-16",kind:"注意情報",pref:"山口",city:"県内",basis:"headline",
+  desc:"今月上旬、息子などを名乗り高齢者から現金をだまし取るオレオレ詐欺の被害が、県内で9件相次いだ。",
+  src:"NHK",url:"https://news.web.nhk/newsweb/na/nd-20261216de92507"},
+ {d:"2026-12-16",kind:"注意情報",pref:"秋田",city:"秋田市",basis:"headline",
+  desc:"警察官を名乗り事件の犯人の疑いがあると告げる電話で、80代女性が現金820万円をだまし取られた。",
+  src:"NHK",url:"https://news.web.nhk/newsweb/na/nd-20261216de92251"},
+ {d:"2026-12-15",kind:"注意情報",pref:"島根",city:"浜田市",basis:"headline",
+  desc:"今年最後の年金支給日に合わせ、警察などが商業施設で特殊詐欺への注意を呼びかけた。",
+  src:"NHK",url:"https://news.web.nhk/newsweb/na/nd-20261215de91677"},
+ {d:"2026-12-15",kind:"注意情報",pref:"愛媛",city:"松山市",basis:"headline",
+  desc:"警察官を名乗る人物などからのうその電話で、70代女性が8700万円余りをだまし取られたと報じられた。",
+  src:"NHK",url:"https://news.web.nhk/newsweb/na/nd-20261215de91949"},
+ {d:"2026-12-14",kind:"注意情報",pref:"兵庫",city:"西宮市",
+  desc:"パソコンの警告画面をきっかけに、IT会社の社員をかたる者へ修理費名目で200万円を送金させられる被害があった。表示された番号に電話しないこと。",
+  src:"西宮市（兵庫県警察の情報）",url:"https://www.nishi.or.jp/kurashi/anshin/bohanjoho/chui/bouhannjouhou.html"},
+ {d:"2026-12-11",kind:"予兆電話",pref:"大阪",city:"大阪市",
+  desc:"住吉区内で、市や区の職員を名乗り還付金の制度を口実に口座番号や暗証番号を聞き出そうとする不審電話が連続している。",
+  src:"大阪市住吉区",url:"https://www.city.osaka.lg.jp/sumiyoshi/page/0000484879.html"},
  {d:"2026-12-16",kind:"予兆電話",pref:"埼玉",city:"新座市",
   desc:"12月7日〜13日の1週間に予兆電話15件。警察官を名乗るものが7件、郵便局員が4件などで、荷物や口座の悪用を理由に不安をあおる。",
   src:"埼玉県警察（新座警察署）",url:"https://www.police.pref.saitama.lg.jp/p0110/kenke/keimu/261214.html"},
@@ -672,6 +700,7 @@ const ALERTS=[
 /* 都道府県警察の公式SNS。県警の公式サイト（verify）でリンクが確認できたものだけを載せる。
    url は x.com のアカウントか、県警公式サイトの案内ページ。 */
 const POLICE_LINKS={
+ "和歌山":[{name:"和歌山県警察本部 生活安全企画課（X）",url:"https://x.com/wpp_hanyoku",verify:"https://www.police.pref.wakayama.lg.jp/05_kenkei/Twitter/index.html"}],
  "三重":[{name:"三重県警察広報室（X）",url:"https://x.com/Mpp_mie",verify:"https://www.police.pref.mie.jp/tw_unyou_pori.pdf"}],
  "長野":[{name:"長野県警察（X）",url:"https://x.com/police_nagano",verify:"https://www.pref.nagano.lg.jp/police/oshirase/oshirase/saiyo.html"}],
  "茨城":[{name:"茨城県警察【特殊詐欺対策】のX（公式の案内ページ）",url:"https://www.pref.ibaraki.jp/kenkei/under/public_sns.html",verify:"https://www.pref.ibaraki.jp/kenkei/under/public_sns.html"}],
