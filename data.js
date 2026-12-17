@@ -1,5 +1,5 @@
 /* トクリュウ事件マップ データ。自動更新はこのファイルだけを編集する。 */
-const UPDATED="2026-12-17";
+const UPDATED="2026-12-18";
 const TYPES={
   murder:{label:"強盗殺人",color:"var(--murder)",rank:4},
   robbery:{label:"強盗・強盗致傷",color:"var(--robbery)",rank:3},
@@ -10,6 +10,7 @@ const TYPES={
 };
 /* 市区町村の中心付近（役所所在地の概略）。vague=市区町村不明で県の中心 */
 const PLACES={
+ "高知|高知市":[33.559,133.531],"長野|飯田市":[35.515,137.822],
  "和歌山|田辺市":[33.728,135.378],
  "島根|浜田市":[34.899,132.080],"愛媛|松山市":[33.839,132.766],
  "山梨|南アルプス市":[35.608,138.465],
@@ -432,6 +433,24 @@ const CASES=[
 /* 警察の注意情報（予兆電話・不審な電話や訪問の多発など）。サイトには発表日から30日間だけ表示される。
    kind: 予兆電話／注意情報。電話番号・個人名は書かない。 */
 const ALERTS=[
+ {d:"2026-12-17",kind:"注意情報",pref:"高知",city:"高知市",basis:"headline",
+  desc:"SNSの「炊飯器を無料で譲る」という投稿に応じた50代女性が、本人確認を名目に現金約300万円をだまし取られた。面識のない相手との取引に注意。",
+  src:"NHK",url:"https://news.web.nhk/newsweb/na/nd-20261217de93202"},
+ {d:"2026-12-17",kind:"注意情報",pref:"神奈川",city:"県内",basis:"headline",
+  desc:"神奈川県内に特殊詐欺警戒情報が出ている（12月17日午前11時半現在）。",
+  src:"tvkニュース（Yahoo!ニュース）",url:"https://news.yahoo.co.jp/articles/ffc94e0f415667978f2dac5f1187daa4a83c9e74"},
+ {d:"2026-12-16",kind:"注意情報",pref:"神奈川",city:"県内",basis:"headline",
+  desc:"神奈川県内に特殊詐欺警報が出ている（12月16日午前11時半現在）。",
+  src:"tvkニュース（Yahoo!ニュース）",url:"https://news.yahoo.co.jp/articles/127d75993cdb8307262fbf66f59ba100fe3a62b9"},
+ {d:"2026-12-15",kind:"注意情報",pref:"神奈川",city:"県内",basis:"headline",
+  desc:"神奈川県内に特殊詐欺警報が出ている（12月15日午前11時半現在）。",
+  src:"tvkニュース（Yahoo!ニュース）",url:"https://news.yahoo.co.jp/articles/a9c6e6bce3a822a6ff11c0f35007fe6de244e319"},
+ {d:"2026-12-15",kind:"注意情報",pref:"香川",city:"県内",basis:"headline",
+  desc:"ニセ警察詐欺で50代男性が約1億800万円相当の暗号資産をだまし取られ、県内の特殊詐欺として今年最悪の被害となった。",
+  src:"NHK",url:"https://news.web.nhk/newsweb/na/nd-20261215de92033"},
+ {d:"2026-12-12",kind:"注意情報",pref:"長野",city:"飯田市",basis:"headline",
+  desc:"警察官や検察官を名乗り、口座が犯罪に利用されていると告げる電話で、70代男性が約4000万円をだまし取られた。",
+  src:"NBS長野放送（エキサイトニュース）",url:"https://www.excite.co.jp/news/article/nbs_1504317076121223541/"},
  {d:"2026-12-17",kind:"注意情報",pref:"福島",city:"福島市",basis:"headline",
   desc:"警察官や検察官などをかたり事件への関与を疑う電話で、80代女性が現金約1100万円をだまし取られた。",
   src:"NHK",url:"https://news.web.nhk/newsweb/na/nd-20261217de92877"},
