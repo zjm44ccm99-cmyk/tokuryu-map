@@ -10,6 +10,7 @@ const TYPES={
 };
 /* 市区町村の中心付近（役所所在地の概略）。vague=市区町村不明で県の中心 */
 const PLACES={
+ "和歌山|田辺市":[33.728,135.378],
  "島根|浜田市":[34.899,132.080],"愛媛|松山市":[33.839,132.766],
  "山梨|南アルプス市":[35.608,138.465],
  "静岡|静岡市":[34.976,138.383],
@@ -54,6 +55,9 @@ const PLACES={
 };
 const S24="首都圏連続強盗（2024）";
 const CASES=[
+ {d:"1900-01-01",nodate:true,show:"報道時期未確認",basis:"headline",pref:"福岡",city:"県内",type:"theft",
+  desc:"特殊詐欺の被害金が入った口座のキャッシュカードを不正に使い資金洗浄をしたとして、ベトナム人らのグループ10人が窃盗などの疑いで逮捕された。トクリュウの犯行の可能性がある。",
+  src:"KBC九州朝日放送",url:"https://kbc.co.jp/news/article.php?id=18364826"},
  {d:"2026-12-16",show:"2026年12月16日報道",basis:"headline",pref:"山形",city:"県内",type:"fraud",
   desc:"山形県内の企業などのインターネット口座から預金が相次いで不正送金された事件で、ベトナム人数十人のグループの関与が浮かび、「外国人トクリュウ」の実態として報じられた。",
   src:"NHK",url:"https://news.web.nhk/newsweb/na/nd-20261216de92385"},
@@ -428,6 +432,18 @@ const CASES=[
 /* 警察の注意情報（予兆電話・不審な電話や訪問の多発など）。サイトには発表日から30日間だけ表示される。
    kind: 予兆電話／注意情報。電話番号・個人名は書かない。 */
 const ALERTS=[
+ {d:"2026-12-17",kind:"注意情報",pref:"福島",city:"福島市",basis:"headline",
+  desc:"警察官や検察官などをかたり事件への関与を疑う電話で、80代女性が現金約1100万円をだまし取られた。",
+  src:"NHK",url:"https://news.web.nhk/newsweb/na/nd-20261217de92877"},
+ {d:"2026-12-17",kind:"注意情報",pref:"秋田",city:"秋田市",basis:"headline",
+  desc:"警察官を名乗り事件の容疑者の1人になっていると告げる電話で、20代男性が約660万円相当の暗号資産をだまし取られた。",
+  src:"NHK",url:"https://news.web.nhk/newsweb/na/nd-20261217de92834"},
+ {d:"2026-12-17",kind:"注意情報",pref:"和歌山",city:"田辺市",
+  desc:"宅配業者と警察官を順に名乗る電話で、60代女性が現金をだまし取られた。警察がお金を振り込ませることはないとして注意を呼びかけている。",
+  src:"WBS和歌山放送",url:"https://news.wbs.co.jp/222497"},
+ {d:"2026-12-15",kind:"予兆電話",pref:"群馬",city:"前橋市",
+  desc:"配送業者を名乗り、不在の荷物を警察に渡したとして警察官役に代わる不審電話が確認された。口座や資産の状況は答えずに電話を切って相談を。",
+  src:"前橋市",url:"https://maebashi-city.site.ktaiwork.jp/2026/12/15/%E3%80%90%E7%89%B9%E6%AE%8A%E8%A9%90%E6%AC%BA%E3%80%91%E9%85%8D%E9%80%81%E6%A5%AD%E8%80%85%E3%82%92%E9%A8%99%E3%82%8B%E4%B8%8D%E5%AF%A9%E3%81%AA%E9%9B%BB%E8%A9%B1%E3%81%AB%E6%B3%A8%E6%84%8F%EF%BC%81/"},
  {d:"2026-12-16",kind:"予兆電話",pref:"群馬",city:"前橋市",
   desc:"大手配送業者をかたる自動音声の不審電話が、市内の固定電話に多数かかっている。応じずに切り、家族や警察に相談を。",
   src:"前橋市",url:"https://maebashi-city.site.ktaiwork.jp/2026/12/16/%E3%80%90%E7%89%B9%E6%AE%8A%E8%A9%90%E6%AC%BA%E3%80%91%E9%85%8D%E9%80%81%E6%A5%AD%E8%80%85%E3%82%92%E9%A8%99%E3%82%8B%E4%B8%8D%E5%AF%A9%E9%9B%BB%E8%A9%B1%E3%81%AB%E6%B3%A8%E6%84%8F%EF%BC%81/"},
@@ -700,6 +716,7 @@ const ALERTS=[
 /* 都道府県警察の公式SNS。県警の公式サイト（verify）でリンクが確認できたものだけを載せる。
    url は x.com のアカウントか、県警公式サイトの案内ページ。 */
 const POLICE_LINKS={
+ "鳥取":[{name:"鳥取県警察本部（X）",url:"https://x.com/TP_kouhou",verify:"https://www.pref.tottori.lg.jp/socialmedia/"}],
  "和歌山":[{name:"和歌山県警察本部 生活安全企画課（X）",url:"https://x.com/wpp_hanyoku",verify:"https://www.police.pref.wakayama.lg.jp/05_kenkei/Twitter/index.html"}],
  "三重":[{name:"三重県警察広報室（X）",url:"https://x.com/Mpp_mie",verify:"https://www.police.pref.mie.jp/tw_unyou_pori.pdf"}],
  "長野":[{name:"長野県警察（X）",url:"https://x.com/police_nagano",verify:"https://www.pref.nagano.lg.jp/police/oshirase/oshirase/saiyo.html"}],
