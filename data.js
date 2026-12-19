@@ -1,5 +1,5 @@
 /* トクリュウ事件マップ データ。自動更新はこのファイルだけを編集する。 */
-const UPDATED="2026-12-18";
+const UPDATED="2026-12-19";
 const TYPES={
   murder:{label:"強盗殺人",color:"var(--murder)",rank:4},
   robbery:{label:"強盗・強盗致傷",color:"var(--robbery)",rank:3},
@@ -433,6 +433,12 @@ const CASES=[
 /* 警察の注意情報（予兆電話・不審な電話や訪問の多発など）。サイトには発表日から30日間だけ表示される。
    kind: 予兆電話／注意情報。電話番号・個人名は書かない。 */
 const ALERTS=[
+ {d:"2026-12-18",kind:"注意情報",pref:"北海道",city:"札幌市",basis:"headline",
+  desc:"札幌市の70代女性が、警察官などをかたる電話を信じて現金と金塊など約6億6000万円相当をだまし取られた。道内の特殊詐欺として過去最悪の被害額とされる。",
+  src:"NHK",url:"https://news.web.nhk/newsweb/na/nd-20261218de93583"},
+ {d:"2026-12-18",kind:"注意情報",pref:"神奈川",city:"県内",basis:"headline",
+  desc:"神奈川県内に特殊詐欺警戒情報が出ている（12月18日午前11時半現在）。",
+  src:"tvkニュース（Yahoo!ニュース）",url:"https://news.yahoo.co.jp/articles/fddfdd841892208e91c0bee8314a9d5abc0a897f"},
  {d:"2026-12-17",kind:"注意情報",pref:"高知",city:"高知市",basis:"headline",
   desc:"SNSの「炊飯器を無料で譲る」という投稿に応じた50代女性が、本人確認を名目に現金約300万円をだまし取られた。面識のない相手との取引に注意。",
   src:"NHK",url:"https://news.web.nhk/newsweb/na/nd-20261217de93202"},
